@@ -1,26 +1,30 @@
-# ALSKwela Elementary LS6 - GitHub Pages Deployment
+# ALSKwela JHS LS2 Science - GitHub Pages Deployment
 
-App name: **Elementary ALS A&E Reviewer LS 6 - Digital Citizenship**  
-Home Screen label: **Elem A&E LS6 Digital**
+## Illustrated reviewer v4.1.1
 
-## Publish online
+Existing users can reopen the installed reviewer online or refresh its home screen once. Look for **Science reviewer v4.1.1** and the offline confirmation. Keep the same browser and site data to preserve saved practice. If an older screen persists, open [the update checker](./verify-update-v3.html) online, select **Check and activate**, then open the reviewer.
 
-1. Create a new public GitHub repository called `alskwela-ls6-digital-reviewer-elementary`.
-2. Unzip the deployment package on your computer. Upload the extracted files into the **root** of your repository, not inside an extra folder. Required files: `index.html`, `manifest.webmanifest`, `sw.js`, `icon-192.png`, `icon-512.png`, `.nojekyll`.
-3. Commit on the `main` branch.
-4. In **Settings > Pages**, choose **Deploy from a branch** and select `main` with `/(root)`.
-5. Copy your HTTPS Pages link into the ALSKwela (Glide) Open Link action.
+This release checks for app updates on launch and reconnect. Use **Check for updates** on the home screen to check manually. If **Reload reviewer** appears, select it to open the installed update. During a quiz, finish or use **Save & exit** first. The separate question-bank button checks for additional sets.
+
+For future app releases, use a fresh cache name in sw.js and keep VERSION, the index.html appVersion and display labels, the version header in bank/stimulus-figures.js, report-v3-check.json and verify-update-v3.html in sync. The worker checks both the page and illustration versions before replacing the offline copy. Test an upgrade with saved progress and reopen offline before rollout.
+
+App name: **JHS ALS A&E Reviewer LS 2 - Science**
+Home Screen label: **JHS A&E LS2 Science**
+
+## Publish an approved release
+
+1. Run `python tools/validate_bank.py` here. Check the illustrated items in practice, review, print and the downloaded study PDF.
+2. Use the existing [JHS LS2 Science repository](https://github.com/rantimbol-hue/alskwela-ls2-science-reviewer-jhs) and its main branch. Keep the manifest identity, scope, icons, bank folder and Pages path intact.
+3. Verify the public build in report-v3-check.json, then open the [reviewer](https://rantimbol-hue.github.io/alskwela-ls2-science-reviewer-jhs/) and check the offline confirmation. Test a saved trial before and after reconnecting.
 
 ## Install and test offline (Android)
 
 1. Open the Pages link directly in Chrome while online, not just in Glide's embedded view.
-2. Refresh once and check for **Offline files saved successfully**.
+2. Refresh once and check for the offline confirmation mentioning airplane mode.
 3. Use Chrome's menu > **Install app** or **Add to Home Screen**. A Chrome shortcut may still function offline if cached.
 4. Turn on airplane mode, open the Home Screen app/shortcut, take a practice trial and export a PDF report.
 5. If caching fails, confirm all required files exist in the repository root; load online and refresh again.
 
 ## Student privacy and maintenance
 
-The 90 items are embedded in index.html. Progress stays in the phone's browser storage; nothing is uploaded to a teacher dashboard. The PDF is generated locally. Do not clear site data or uninstall before downloading reports from unfinished trials. Teacher validation, item analysis, and real-device testing are required before release.
-
-For future content updates, upload updated index.html and increment CACHE name in both index.html and sw.js. Keep the existing manifest ID and application name to retain the installed app identity.
+The 120 foundation items are embedded in index.html. Progress stays in the phone's browser storage; nothing is uploaded to a teacher dashboard. The PDF is generated locally. Do not clear site data or uninstall before downloading reports from unfinished trials. Teacher validation, item analysis, and real-device testing are required before release.

@@ -1,9 +1,9 @@
 /* ALSKwela bank-ready v4.0 — pre-cache foundation and expansion sets. */
-const CACHE="alskwela-ae2027-jhs-ls2science-bank-v4-0-20261117-timing-v4-0-2";
+const CACHE="alskwela-ae2027-jhs-ls2science-illustrated-v4-1-1";
 const PREFIX="alskwela-ae2027-jhs-ls2science-";
-const VERSION='4.0.2';
+const VERSION='4.1.1';
 const ROOT=new URL(self.registration.scope);
-const ASSETS=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./verify-update-v3.html','./report-v3-check.json','./bank/expansion-loader.js','./bank/manifest.json','./bank/foundation.json'];
+const ASSETS=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./verify-update-v3.html','./report-v3-check.json','./bank/expansion-loader.js','./bank/manifest.json','./bank/foundation.json','./bank/stimulus-figures.js'];
 async function cacheOne(cache,path){
  const url=new URL(path,ROOT);const response=await fetch(new Request(url.href,{cache:'reload'}));
  if(!response.ok)throw Error(path+': '+response.status);
@@ -18,6 +18,9 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
    await cacheOne(cache,'./'+set.file);
  }
  const index=await cache.match(new URL('./index.html',ROOT).href);
+ if(!(await index.clone().text()).includes("const appVersion='"+VERSION+"'"))throw Error('Reviewer version mismatch');
+ const figures=await cache.match(new URL('./bank/stimulus-figures.js',ROOT).href);
+ if(!(await figures.text()).includes('Science stimuli v'+VERSION))throw Error('Illustrations unavailable');
  await cache.put(ROOT.href,index.clone());
  await self.skipWaiting();
 })()));
@@ -34,6 +37,14 @@ self.addEventListener('fetch',event=>{
  const request=event.request;if(request.method!=='GET')return;
  const u=new URL(request.url);
  if(u.origin!==ROOT.origin||!u.pathname.startsWith(ROOT.pathname))return;
+ // Serve the matching page and illustrations together, even during a partial rollout.
+ if([ROOT.pathname,new URL('./index.html',ROOT).pathname,new URL('./bank/stimulus-figures.js',ROOT).pathname].includes(u.pathname)){
+   event.respondWith((async()=>{
+     const cache=await caches.open(CACHE);
+     return await cache.match(request,{ignoreSearch:true}) || fetch(request);
+   })());
+   return;
+ }
  const bankFile=u.pathname.includes('/bank/');
  if(request.mode==='navigate'||bankFile||u.pathname.endsWith('/report-v3-check.json')){
    event.respondWith((async()=>{
@@ -42,10 +53,6 @@ self.addEventListener('fetch',event=>{
         const response=await fetch(request,{cache:'no-store'});
         if(!response.ok)throw Error('HTTP '+response.status);
         await cache.put(request,response.clone());
-        if(request.mode==='navigate'&&(u.pathname===ROOT.pathname||u.pathname===new URL('./index.html',ROOT).pathname)){
-            await cache.put(ROOT.href,response.clone());
-            await cache.put(new URL('./index.html',ROOT).href,response.clone());
-        }
         return response;
       }catch(error){
          return await cache.match(request,{ignoreSearch:true})||

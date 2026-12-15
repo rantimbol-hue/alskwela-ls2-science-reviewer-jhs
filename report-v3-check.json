@@ -1,9 +1,9 @@
 {
   "app": "JHS_LS2_Science",
-  "version": "4.0.2",
-  "build": "jhs-ls2-science-bank-v4-0-20261117-timing-v4-0-2",
+  "version": "4.1.1",
+  "build": "jhs-ls2-science-illustrated-v4-1-1",
   "report_type": "Three sections; score, start and finish times, elapsed duration; missed-answer LC hints",
-  "banner": "hidden after update; footer manual check",
+  "banner": "home update control and footer verification",
   "question_bank": "expandable v4.0; existing bank unchanged",
   "footer_branding": "Developed by Ralph Anthony Timbol",
   "time_zone": "Asia/Manila (PHT)",
