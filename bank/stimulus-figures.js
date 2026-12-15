@@ -1,4 +1,4 @@
-/* JHS LS2 Science stimuli v4.1.2. Original classroom facsimiles, never live messages.
+/* JHS LS2 Science stimuli v4.1.3. Original classroom facsimiles, never live messages.
    Draw in the common 320-unit coordinate space used by SVG and the study PDF. */
 globalThis.ls2ScienceFigures = (() => {
   const figures=new Map();
@@ -661,5 +661,30 @@ globalThis.ls2ScienceFigures = (() => {
   diagram(120,'Weather advisory  /  Sample','Southwest monsoon carries moist air and heavy rain to parts of the Philippines.','The southwest monsoon is bringing moist air and heavy rain to parts of the Philippines.',p=>{
     cloud(p,204,42,true);cloud(p,257,59,true);houses(p,230,151);p.arrow(21,143,142,31,teal,5);p.txt('SW',9,111);p.txt('Moist air',68,135);
   });
+  // Keep the old stimulus available for saved attempts.
+  const previous=figures.get('LS2-JHS-119');
+  add(119,196,"In one lunar day, a village records two high tides of nearly equal height and two low tides of nearly equal height.",g=>{
+    const text=(value,x,y,bold=false)=>g.label(value,x,y,14,bold,navy);
+    const heading=(g,title)=>{
+      g.box(0,0,320,196,'#eef6fb');
+      g.box(0,0,320,34,navy);
+      g.label(title,12,23,16,true,white);
+    };
+    heading(g,'Tides over one lunar day');
+    const wave=[];
+    // Four alternating half-waves. Heights are relative, not measurements.
+    for(let i=0;i<=96;i++){
+      const t=(i%24)/24, part=Math.floor(i/24);
+      const start=part===0?10:83+(part-1)*76;
+      wave.push([start+(part===0?73:76)*t,92+(part%2?1:-1)*152*t*(1-t)]);
+    }
+    shape(g,[...wave,[311,144],[10,144]],'#bcdfef');
+    line(g,wave,'#14628b',3);
+    text('High',30,49);text('High',180,49);
+    text('Low',105,120);text('Low',257,120);
+    text('The two highs are nearly equal.',12,164);
+    text('The two lows are nearly equal.',12,184);
+  });
+  figures.get('LS2-JHS-119').previous={stimulus:"A coastal village records two high tides and two low tides over approximately one day.",figure:previous};
   return figures;
 })();

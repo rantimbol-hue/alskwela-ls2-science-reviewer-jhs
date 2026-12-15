@@ -6,6 +6,25 @@ import json,sys,re,hashlib
 ROOT=Path(__file__).resolve().parents[1]
 B=ROOT/'bank'
 def read(path):return json.loads(path.read_text(encoding='utf-8'))
+def option_keys(item):
+    choices = [item[c].strip() for c in 'ABCD']
+    if 'genotype_gene' not in item:
+        return [v.lower() for v in choices]
+    gene = item['genotype_gene']
+    assert isinstance(gene, str) and re.fullmatch('[A-Z]', gene), 'Invalid genotype gene'
+    pairs = set()
+    keys = []
+    for value in choices:
+        if re.fullmatch('[a-zA-Z]{2}', value):
+            assert value.upper() == gene * 2, 'Wrong gene in genotype'
+            pair = ''.join(sorted(value))
+            pairs.add(pair)
+            keys.append(pair)
+        else:
+            keys.append(value.lower())
+    assert len(pairs) == 3, 'Expected three distinct genotypes'
+    return keys
+
 manifest=read(B/'manifest.json');foundation=read(B/'foundation.json')
 base=foundation['items'];size=manifest['trial_size'];
 assert hashlib.sha256(json.dumps(base,ensure_ascii=False,sort_keys=True).encode()).hexdigest()==manifest['foundation_sha256'], 'Foundation checksum mismatch'
@@ -29,7 +48,8 @@ for info in manifest['sets']:
  for q in rows['items']:
   assert q['set']==label and q['item_id'] not in ids,q.get('item_id');ids.add(q['item_id'])
   assert q['answer'] in 'ABCD' and q[q['answer']]==q['correct_text'],q['item_id']
-  assert len(set(q[c].strip().lower() for c in 'ABCD'))==4,q['item_id']
+  keys=option_keys(q)
+  assert all(keys) and len(set(keys))==4,q['item_id']
   assert all(q.get(x) for x in ['question','competency_id','focus','explanation','feedback_correct','feedback_incorrect']),q['item_id']
   counts[q['difficulty']]+=1
  assert counts==target,(label,counts,target)

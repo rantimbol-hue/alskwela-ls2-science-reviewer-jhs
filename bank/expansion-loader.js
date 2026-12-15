@@ -35,13 +35,30 @@ function refreshLabels(sets){
   if(window.location.protocol==='file:')say(`Foundation ${FOUNDATION.length} questions only. Open the hosted app for expandable sets.`);
   else say(`${BANK.length} questions available · Sets A–C${sets.length?', '+sets.map(s=>s.id).join(', '):''} · bank ${compactVersion()}. Offline copies retained.`);
 }
+// Only declared single-gene crosses can use case-sensitive allele pairs.
+function optionKeys(item){
+  const choices=['A','B','C','D'].map(l=>String(item[l]||'').trim());
+  if(!Object.hasOwn(item,'genotype_gene'))return choices.map(v=>v.toLowerCase());
+  const gene=item.genotype_gene;
+  if(typeof gene!=='string'||!/^[A-Z]$/.test(gene))throw Error('Invalid genotype gene');
+  const pairs=new Set();
+  const keys=choices.map(v=>{
+    if(!/^[a-zA-Z]{2}$/.test(v))return v.toLowerCase();
+    if(v.toUpperCase()!==gene+gene)throw Error('Wrong gene in genotype');
+    const pair=[...v].sort().join('');
+    pairs.add(pair);
+    return pair;
+  });
+  if(pairs.size!==3)throw Error('Expected three distinct genotypes');
+  return keys;
+}
 function validateEntry(item,setId,globalIds){
   if(!item || typeof item!=='object' || !item.item_id || globalIds.has(item.item_id))throw Error('Duplicate or missing question ID');
   if(item.set!==setId)throw Error(`Question ${item.item_id} has the wrong set label`);
   if(!['A','B','C','D'].includes(item.answer) || item[item.answer]!==item.correct_text)throw Error(`Incorrect answer mapping in ${item.item_id}`);
   if(!['Easy','Moderate','Challenging'].includes(item.difficulty))throw Error(`Invalid difficulty for ${item.item_id}`);
   if(!item.question || !item.competency_id || !item.focus || !item.explanation || !item.feedback_correct || !item.feedback_incorrect)throw Error(`Incomplete question ${item.item_id}`);
-  const unique=new Set(['A','B','C','D'].map(l=>String(item[l]||'').trim().toLowerCase()));
+  const unique=new Set(optionKeys(item));
   if(unique.size!==4 || unique.has(''))throw Error(`Repeated or empty options in ${item.item_id}`);
   globalIds.add(item.item_id);
 }

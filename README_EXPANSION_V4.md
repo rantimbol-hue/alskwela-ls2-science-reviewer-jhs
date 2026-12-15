@@ -20,3 +20,7 @@ It preserves all original foundation questions (A–C), the same app name, saved
 6. Open the installed reviewer online and tap `Check for new question sets`; confirm Set D appears and then test it offline.
 
 **Notes:** Foundation questions are duplicated intentionally: in the original embedded HTML for reliable offline continuity and in `bank/foundation.json` as an immutable archival export. Future sets live only in new JSON files. The existing randomized mode uses its original CG-balanced blueprint but can sample added questions mapped to the current competencies. If new official guidelines change competencies or test blueprint, revise the TOS and selection rules through a separately validated engine update first. The GitHub-hosted question bank is publicly inspectable; this is a practice reviewer, not a secure examination platform.
+
+## Single-gene genotype choices
+
+For a single-gene cross with three genotype choices and one descriptive alternative, add `"genotype_gene": "T"` to the new item, using its uppercase allele letter. Both checks preserve TT, Tt and tt, treat tT as equivalent to Tt and reject a mismatched gene. Use a phrase for the fourth choice. Undeclared items still use case-insensitive duplicate checks. The existing foundation item LS2-JHS-058 stays unchanged.

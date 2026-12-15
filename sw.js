@@ -1,7 +1,7 @@
 /* ALSKwela bank-ready v4.0 — pre-cache foundation and expansion sets. */
-const CACHE="alskwela-ae2027-jhs-ls2science-illustrated-v4-1-2";
+const CACHE="alskwela-ae2027-jhs-ls2science-illustrated-v4-1-3";
 const PREFIX="alskwela-ae2027-jhs-ls2science-";
-const VERSION='4.1.2';
+const VERSION='4.1.3';
 const ROOT=new URL(self.registration.scope);
 const ASSETS=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./verify-update-v3.html','./report-v3-check.json','./bank/expansion-loader.js','./bank/manifest.json','./bank/foundation.json','./bank/stimulus-figures.js'];
 async function cacheOne(cache,path){
