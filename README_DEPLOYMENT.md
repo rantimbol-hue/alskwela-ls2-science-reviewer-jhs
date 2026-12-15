@@ -1,8 +1,10 @@
 # ALSKwela JHS LS2 Science - GitHub Pages Deployment
 
-## Illustrated reviewer v4.1.1
+Bank 1.0.1 updates LS2-JHS-072. New attempts use the corrections. Saved attempts retain their original questions and scoring. The foundation export’s original draft version and authoring statistics describe the source draft. See bank/manifest.json for the released bank version and checksum.
 
-Existing users can reopen the installed reviewer online or refresh its home screen once. Look for **Science reviewer v4.1.1** and the offline confirmation. Keep the same browser and site data to preserve saved practice. If an older screen persists, open [the update checker](./verify-update-v3.html) online, select **Check and activate**, then open the reviewer.
+## Illustrated reviewer v4.1.2
+
+Existing users can reopen the installed reviewer online or refresh its home screen once. Look for **Science reviewer v4.1.2** and the offline confirmation. Keep the same browser and site data to preserve saved practice. If an older screen persists, open [the update checker](./verify-update-v3.html) online, select **Check and activate**, then open the reviewer.
 
 This release checks for app updates on launch and reconnect. Use **Check for updates** on the home screen to check manually. If **Reload reviewer** appears, select it to open the installed update. During a quiz, finish or use **Save & exit** first. The separate question-bank button checks for additional sets.
 

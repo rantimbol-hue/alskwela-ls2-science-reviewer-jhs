@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "app_id": "JHS_LS2_Science",
-  "bank_version": "1.0.0",
+  "bank_version": "1.0.1",
   "trial_size": 40,
   "foundation_count": 120,
-  "foundation_sha256": "5656c9bca82dfe6d8c0e7266a930ed39579547027f91a2d72e29bb5e3b052466",
+  "foundation_sha256": "49ae6a5b24a95b3c1a09dacf806536a30045c95efbe6b68e08e3eabcf7fc8f8e",
   "foundation_sets": [
     "A",
     "B",
