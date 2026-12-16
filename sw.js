@@ -1,9 +1,9 @@
 /* ALSKwela bank-ready v4.0 — pre-cache foundation and expansion sets. */
-const CACHE="alskwela-ae2027-jhs-ls2science-illustrated-v4-1-4";
+const CACHE="alskwela-ae2027-jhs-ls2science-illustrated-v4-2-0";
 const PREFIX="alskwela-ae2027-jhs-ls2science-";
-const VERSION='4.1.4';
+const VERSION='4.2.0';
 const ROOT=new URL(self.registration.scope);
-const ASSETS=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./verify-update-v3.html','./report-v3-check.json','./bank/expansion-loader.js','./bank/manifest.json','./bank/foundation.json','./bank/stimulus-figures.js'];
+const ASSETS=['./practice.html','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./verify-update-v3.html','./report-v3-check.json','./bank/expansion-loader.js','./bank/manifest.json','./bank/foundation.json','./bank/stimulus-figures.js'];
 async function cacheOne(cache,path){
  const url=new URL(path,ROOT);const response=await fetch(new Request(url.href,{cache:'reload'}));
  if(!response.ok)throw Error(path+': '+response.status);
@@ -38,7 +38,7 @@ self.addEventListener('fetch',event=>{
  const u=new URL(request.url);
  if(u.origin!==ROOT.origin||!u.pathname.startsWith(ROOT.pathname))return;
  // Serve the matching page and illustrations together, even during a partial rollout.
- if([ROOT.pathname,new URL('./index.html',ROOT).pathname,new URL('./bank/stimulus-figures.js',ROOT).pathname].includes(u.pathname)){
+ if([ROOT.pathname,new URL('./practice.html',ROOT).pathname,new URL('./index.html',ROOT).pathname,new URL('./bank/stimulus-figures.js',ROOT).pathname].includes(u.pathname)){
    event.respondWith((async()=>{
      const cache=await caches.open(CACHE);
      return await cache.match(request,{ignoreSearch:true}) || fetch(request);

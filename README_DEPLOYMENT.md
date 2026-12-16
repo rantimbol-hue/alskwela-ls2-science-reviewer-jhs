@@ -1,10 +1,12 @@
 # ALSKwela JHS LS2 Science - GitHub Pages Deployment
 
+Extra practice in v4.2.0 adds 8 illustrated questions in practice.html. The offline page saves the last responses separately on this device. Sets A–C, random trials, scores and reports remain unchanged. Reserve LS2-JHS-121, LS2-JHS-122, LS2-JHS-123, LS2-JHS-124, LS2-JHS-125, LS2-JHS-126, LS2-JHS-127, LS2-JHS-128 for these items when preparing future sets.
+
 Bank 1.0.3 updates LS2-JHS-046, LS2-JHS-007, LS2-JHS-047, LS2-JHS-013, LS2-JHS-053, LS2-JHS-106, LS2-JHS-067, LS2-JHS-108, LS2-JHS-072, LS2-JHS-114, LS2-JHS-073, LS2-JHS-037, LS2-JHS-039, LS2-JHS-120. New attempts use the approved curriculum alignment. Saved attempts retain their original questions and scoring. Original authoring statistics describe the source draft. See bank/manifest.json for the current version and checksum.
 
-## Illustrated reviewer v4.1.4
+## Illustrated reviewer v4.2.0
 
-Existing users can reopen the installed reviewer online or refresh its home screen once. Look for **Science reviewer v4.1.4** and the offline confirmation. Keep the same browser and site data to preserve saved practice. If an older screen persists, open [the update checker](./verify-update-v3.html) online, select **Check and activate**, then open the reviewer.
+Existing users can reopen the installed reviewer online or refresh its home screen once. Look for **Science reviewer v4.2.0** and the offline confirmation. Keep the same browser and site data to preserve saved practice. If an older screen persists, open [the update checker](./verify-update-v3.html) online, select **Check and activate**, then open the reviewer.
 
 This release checks for app updates on launch and reconnect. Use **Check for updates** on the home screen to check manually. If **Reload reviewer** appears, select it to open the installed update. During a quiz, finish or use **Save & exit** first. The separate question-bank button checks for additional sets.
 

@@ -1,9 +1,10 @@
 {
   "app": "JHS_LS2_Science",
-  "version": "4.1.4",
-  "build": "jhs-ls2-science-illustrated-v4-1-4",
+  "version": "4.2.0",
+  "build": "jhs-ls2-science-illustrated-v4-2-0",
   "report_type": "Three sections; score, start and finish times, elapsed duration; missed-answer LC hints",
   "banner": "home update control and footer verification",
+  "extra_practice": ["LS2-JHS-121", "LS2-JHS-122", "LS2-JHS-123", "LS2-JHS-124", "LS2-JHS-125", "LS2-JHS-126", "LS2-JHS-127", "LS2-JHS-128"],
   "question_bank": "1.0.3 · approved curriculum alignment for LS2-JHS-046, LS2-JHS-007, LS2-JHS-047, LS2-JHS-013, LS2-JHS-053, LS2-JHS-106, LS2-JHS-067, LS2-JHS-108, LS2-JHS-072, LS2-JHS-114, LS2-JHS-073, LS2-JHS-037, LS2-JHS-039, LS2-JHS-120",
   "footer_branding": "Developed by Ralph Anthony Timbol",
   "time_zone": "Asia/Manila (PHT)",

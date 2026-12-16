@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Extra practice · JHS Science · ALSKwela</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eef4f8;color:#163351;font:1rem/1.5 system-ui,sans-serif}
+header{background:#12355a;color:white;padding:1rem}
+main,header div{max-width:660px;margin:auto}
+a{color:inherit}
+main{padding:12px}
+h1{font-size:1.45rem;margin:.5rem 0}
+h2,h3{font-size:1.1rem}
+article,.sim{background:white;border:1px solid #cddae5;border-radius:16px;padding:14px;margin:16px 0}
+svg{display:block;width:100%;max-width:390px;height:auto;margin:auto}
+button,select,textarea{font:inherit;color:inherit;padding:10px;border:1px solid #8aa9bf;border-radius:10px;background:white}
+button{cursor:pointer;font-weight:600}
+button:hover,button[aria-pressed=true],.primary{background:#124978;color:white}
+.choice{display:block;text-align:left;width:100%;margin:8px 0}
+.row:not([hidden]){display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+select{display:block}
+#feedback:not(:empty),#output{padding:12px;background:#edf6fa;border-radius:10px;margin:10px 0}
+#feedback.correct{background:#d9f6e6}
+small{font-weight:600;color:#40617d}
+</style>
+<header><div><a href="./">← ALSKwela reviewer</a><h1>JHS Science · Extra practice</h1>Practice at your own pace. These answers do not affect your trial score or report.</div></header>
+<main>
+<div class="row" id="nav"><button id="prev">Previous</button><select aria-label="Question" id="jump"></select><button id="next">Next</button></div>
+<article>
+<small id="info"></small>
+<div id="figure"></div>
+<h2 id="stem"></h2>
+<div id="choices"></div>
+<div id="feedback" role="status"></div>
+</article>
+
+<p id="progress"></p>
+<a href="./">Return to reviewer</a>
+</main>
+<script type="application/json" id="items">
+[
+  {
+    "item_id": "LS2-JHS-121",
+    "set": null,
+    "number": "121",
+    "competency_id": "LC11",
+    "level": "Proficient",
+    "domain": "Science of Materials",
+    "focus": "Representing a chemical change in words and symbols",
+    "difficulty": "Moderate",
+    "cognitive": "Apply / Interpret",
+    "stimulus": "Reaction card. Calcium carbonate breaks down into calcium oxide and carbon dioxide. Calcium carbonate has the formula CaCO₃.",
+    "question": "Which equation shows the change on the reaction card and conserves every kind of atom?",
+    "A": "CaCO₃ → CaO + CO",
+    "B": "CaO + CO₂ → CaCO₃",
+    "C": "CaCO₃ → CaO + CO₂",
+    "D": "CaCO₃ → CaO₂ + CO₂",
+    "answer": "C",
+    "correct_text": "CaCO₃ → CaO + CO₂",
+    "feedback_correct": "Tama! Calcium carbonate is the starting compound on the left.",
+    "feedback_incorrect": "Subukan muli. Tingnan kung alin ang panimulang sangkap at kung ano ang nabuo.",
+    "explanation": "Calcium carbonate is the starting compound on the left. Sa magkabilang panig, may isang calcium, isang carbon at tatlong oxygen. The reverse equation describes a different change.",
+    "cg_pages": "8",
+    "review_status": "Approved extra practice",
+    "svg": "<svg class=\"stimulus-figure\" xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"208\" viewBox=\"0 0 320 208\" role=\"img\" aria-label=\"Reaction card. Calcium carbonate breaks down into calcium oxide and carbon dioxide. Calcium carbonate has the formula CaCO₃.\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"208\" fill=\"#eaf4fa\"/><rect x=\"0\" y=\"0\" width=\"320\" height=\"34\" fill=\"#143653\"/><text x=\"12\" y=\"23\" font-size=\"16\" font-weight=\"700\" fill=\"#ffffff\">Reaction card</text><rect x=\"12\" y=\"48\" width=\"296\" height=\"40\" fill=\"#ffffff\"/><text x=\"78\" y=\"74\" font-size=\"17\" font-weight=\"700\" fill=\"#143653\">Calcium carbonate</text><polyline points=\"160,90 160,112\" fill=\"none\" stroke=\"#087263\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"160,118 164.96880137843738,109.3218082032235 155.03119862156262,109.3218082032235\" fill=\"#087263\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"177\" y=\"107\" font-size=\"13\" font-weight=\"400\" fill=\"#143653\">breaks down into</text><rect x=\"9\" y=\"120\" width=\"136\" height=\"39\" fill=\"#d4f0e6\"/><rect x=\"168\" y=\"120\" width=\"143\" height=\"39\" fill=\"#d4f0e6\"/><text x=\"20\" y=\"145\" font-size=\"15\" font-weight=\"700\" fill=\"#143653\">Calcium oxide</text><text x=\"151\" y=\"145\" font-size=\"17\" font-weight=\"700\" fill=\"#143653\">+</text><text x=\"180\" y=\"145\" font-size=\"15\" font-weight=\"700\" fill=\"#143653\">Carbon dioxide</text><text x=\"13\" y=\"185\" font-size=\"14\" font-weight=\"400\" fill=\"#143653\">Formula of calcium carbonate</text><text x=\"235\" y=\"186\" font-size=\"18\" font-weight=\"700\" fill=\"#143653\">CaCO₃</text></svg>",
+    "references": []
+  },
+  {
+    "item_id": "LS2-JHS-122",
+    "set": null,
+    "number": "122",
+    "competency_id": "LC23",
+    "level": "Proficient",
+    "domain": "Life Science",
+    "focus": "Plant uptake and animal respiration in the carbon cycle",
+    "difficulty": "Moderate",
+    "cognitive": "Apply / Interpret",
+    "stimulus": "Carbon flow. Arrow 1 goes from carbon dioxide in the air to grass. Arrow 2 goes from grass to a goat that eats it. Arrow 3 goes from the goat back to carbon dioxide in the air.",
+    "question": "Which explanation accounts for carbon moving along arrows 1 and 3?",
+    "A": "Grass releases carbon dioxide and the goat absorbs it.",
+    "B": "Grass takes in carbon dioxide and the goat breathes it out.",
+    "C": "Grass absorbs carbon from soil and the goat eats the grass.",
+    "D": "Grass takes in carbon dioxide and the goat stores it as fat.",
+    "answer": "B",
+    "correct_text": "Grass takes in carbon dioxide and the goat breathes it out.",
+    "feedback_correct": "Tama! Grass uses carbon dioxide during photosynthesis.",
+    "feedback_incorrect": "Subukan muli. Sundan ang mga palaso mula sa hangin hanggang sa kambing at pabalik.",
+    "explanation": "Grass uses carbon dioxide during photosynthesis. Kinakain ng kambing ang damo. Sa cellular respiration, nabubuo ang carbon dioxide na inilalabas ng kambing sa paghinga.",
+    "cg_pages": "15",
+    "review_status": "Approved extra practice",
+    "svg": "<svg class=\"stimulus-figure\" xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"239\" viewBox=\"0 0 320 239\" role=\"img\" aria-label=\"Carbon flow. Arrow 1 goes from carbon dioxide in the air to grass. Arrow 2 goes from grass to a goat that eats it. Arrow 3 goes from the goat back to carbon dioxide in the air.\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"239\" fill=\"#eaf4fa\"/><rect x=\"0\" y=\"0\" width=\"320\" height=\"34\" fill=\"#143653\"/><text x=\"12\" y=\"23\" font-size=\"16\" font-weight=\"700\" fill=\"#ffffff\">Carbon flow in a pasture</text><rect x=\"46\" y=\"45\" width=\"228\" height=\"36\" fill=\"#ffffff\"/><text x=\"65\" y=\"68\" font-size=\"15\" font-weight=\"700\" fill=\"#143653\">Carbon dioxide in the air</text><polyline points=\"91,85 65.60849439498705,137.59669018181253\" fill=\"none\" stroke=\"#087263\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"63,143 71.2474979888747,137.34502193430356 62.29817356463001,133.02465841915097\" fill=\"#087263\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"104,172 190,172\" fill=\"none\" stroke=\"#087263\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"196,172 187.3218082032235,167.03119862156262 187.3218082032235,176.96880137843738\" fill=\"#087263\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"246,131 220.19980554025312,90.07555361557391\" fill=\"none\" stroke=\"#087263\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"217,85 217.42485139821804,94.99097098831902 225.8313239986835,89.6912382619386\" fill=\"#087263\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"72,104 71.73777120880567,106.49494028981312 70.96254549171121,108.8808397169096 69.70820393249937,111.05342302750968 68.0295672763063,112.91773790572873 66,114.39230484541326 63.70820393249937,115.41267819554184 61.25434155921184,115.93426274441927 58.74565844078816,115.93426274441929 56.291796067500634,115.41267819554184 54,114.39230484541326 51.970432723693705,112.91773790572873 50.291796067500634,111.05342302750968 49.03745450828879,108.8808397169096 48.26222879119433,106.49494028981312 48,104 48.26222879119433,101.50505971018688 49.03745450828879,99.1191602830904 50.29179606750063,96.94657697249032 51.9704327236937,95.08226209427127 53.99999999999999,93.60769515458674 56.29179606750063,92.58732180445816 58.74565844078815,92.06573725558073 61.25434155921184,92.06573725558071 63.708203932499366,92.58732180445816 66,93.60769515458674 68.0295672763063,95.08226209427127 69.70820393249937,96.94657697249032 70.96254549171121,99.1191602830904 71.73777120880567,101.5050597101869\" fill=\"#143653\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"56\" y=\"109\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">1</text><polygon points=\"163,148 162.73777120880567,150.49494028981312 161.9625454917112,152.8808397169096 160.70820393249937,155.05342302750967 159.0295672763063,156.91773790572873 157,158.39230484541326 154.70820393249937,159.41267819554184 152.25434155921184,159.93426274441927 149.74565844078816,159.93426274441927 147.29179606750063,159.41267819554184 145,158.39230484541326 142.9704327236937,156.91773790572873 141.29179606750063,155.05342302750967 140.0374545082888,152.8808397169096 139.26222879119433,150.49494028981312 139,148 139.26222879119433,145.50505971018688 140.0374545082888,143.1191602830904 141.29179606750063,140.94657697249033 142.9704327236937,139.08226209427127 145,137.60769515458674 147.29179606750063,136.58732180445816 149.74565844078816,136.06573725558073 152.25434155921184,136.06573725558073 154.70820393249937,136.58732180445816 157,137.60769515458674 159.0295672763063,139.08226209427127 160.70820393249937,140.94657697249033 161.9625454917112,143.1191602830904 162.73777120880567,145.50505971018688\" fill=\"#143653\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"147\" y=\"153\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">2</text><polygon points=\"268,99 267.73777120880567,101.49494028981312 266.96254549171124,103.8808397169096 265.7082039324994,106.05342302750968 264.0295672763063,107.91773790572873 262,109.39230484541326 259.7082039324994,110.41267819554184 257.25434155921187,110.93426274441927 254.74565844078816,110.93426274441929 252.29179606750063,110.41267819554184 250,109.39230484541326 247.9704327236937,107.91773790572873 246.29179606750063,106.05342302750968 245.0374545082888,103.8808397169096 244.26222879119433,101.49494028981312 244,99 244.26222879119433,96.50505971018688 245.0374545082888,94.1191602830904 246.29179606750063,91.94657697249032 247.9704327236937,90.08226209427127 250,88.60769515458674 252.29179606750063,87.58732180445816 254.74565844078816,87.06573725558073 257.2543415592118,87.06573725558071 259.7082039324994,87.58732180445816 262,88.60769515458674 264.0295672763063,90.08226209427127 265.7082039324994,91.94657697249032 266.96254549171124,94.1191602830904 267.73777120880567,96.5050597101869\" fill=\"#143653\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"252\" y=\"104\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">3</text><rect x=\"20\" y=\"192\" width=\"82\" height=\"6\" fill=\"#855434\"/><polygon points=\"26,192 19,149 29,170 37,148 31,192\" fill=\"#087263\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"36,192 29,159 39,170 47,146 41,192\" fill=\"#508539\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"46,192 39,156 49,170 57,156 51,192\" fill=\"#087263\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"56,192 49,153 59,170 67,154 61,192\" fill=\"#087263\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"66,192 59,150 69,170 77,152 71,192\" fill=\"#508539\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"76,192 69,160 79,170 87,150 81,192\" fill=\"#087263\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"86,192 79,157 89,170 97,148 91,192\" fill=\"#087263\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"216,166 213,194\" fill=\"none\" stroke=\"#99502f\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"223,166 220,194\" fill=\"none\" stroke=\"#99502f\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"257,166 254,194\" fill=\"none\" stroke=\"#99502f\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"265,166 262,194\" fill=\"none\" stroke=\"#99502f\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"273,163 272.25701842494936,166.74241043471966 270.06054555984844,170.3212595753644 266.5065778087482,173.58013454126453 261.75044061620116,176.3766068585931 256,178.5884572681199 249.5065778087482,180.11901729331277 242.55396775110023,180.90139411662892 235.4460322488998,180.90139411662892 228.4934221912518,180.11901729331277 222,178.5884572681199 216.24955938379884,176.3766068585931 211.4934221912518,173.58013454126453 207.93945444015156,170.3212595753644 205.7429815750506,166.74241043471966 205,163 205.7429815750506,159.25758956528034 207.93945444015156,155.6787404246356 211.4934221912518,152.41986545873547 216.2495593837988,149.6233931414069 222,147.4115427318801 228.4934221912518,145.88098270668723 235.44603224889977,145.09860588337108 242.5539677511002,145.09860588337108 249.5065778087482,145.88098270668723 256,147.4115427318801 261.7504406162012,149.6233931414069 266.5065778087482,152.41986545873547 270.06054555984844,155.6787404246356 272.25701842494936,159.25758956528034\" fill=\"#99502f\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"261,166 273,142\" fill=\"none\" stroke=\"#99502f\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"211,160 202,148\" fill=\"none\" stroke=\"#99502f\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"274,139 264,124\" fill=\"none\" stroke=\"#143653\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"282,140 277,124\" fill=\"none\" stroke=\"#143653\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"295,144 294.6722140110071,146.49494028981312 293.703181864639,148.8808397169096 292.1352549156242,151.05342302750967 290.0369590953829,152.91773790572873 287.5,154.39230484541326 284.6352549156242,155.41267819554184 281.5679269490148,155.93426274441927 278.4320730509852,155.93426274441927 275.3647450843758,155.41267819554184 272.5,154.39230484541326 269.9630409046171,152.91773790572873 267.8647450843758,151.05342302750967 266.296818135361,148.8808397169096 265.3277859889929,146.49494028981312 265,144 265.3277859889929,141.50505971018688 266.296818135361,139.1191602830904 267.8647450843758,136.94657697249033 269.9630409046171,135.08226209427127 272.5,133.60769515458674 275.3647450843758,132.58732180445816 278.4320730509852,132.06573725558073 281.5679269490148,132.06573725558073 284.6352549156242,132.58732180445816 287.5,133.60769515458674 290.0369590953829,135.08226209427127 292.1352549156242,136.94657697249033 293.703181864639,139.1191602830904 294.6722140110071,141.50505971018688\" fill=\"#99502f\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"273,140 256,132 264,143\" fill=\"#99502f\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"287,141 286.9562952014676,141.4158233816355 286.8270909152852,141.8134732861516 286.6180339887499,142.17557050458495 286.3382612127177,142.4862896509548 286,142.73205080756887 285.6180339887499,142.9021130325903 285.2090569265353,142.98904379073656 284.7909430734647,142.98904379073656 284.3819660112501,142.9021130325903 284,142.73205080756887 283.6617387872823,142.4862896509548 283.3819660112501,142.17557050458495 283.1729090847148,141.8134732861516 283.0437047985324,141.4158233816355 283,141 283.0437047985324,140.5841766183645 283.1729090847148,140.1865267138484 283.3819660112501,139.82442949541505 283.6617387872823,139.5137103490452 284,139.26794919243113 284.3819660112501,139.0978869674097 284.7909430734647,139.01095620926344 285.2090569265353,139.01095620926344 285.6180339887499,139.0978869674097 286,139.26794919243113 286.3382612127177,139.5137103490452 286.6180339887499,139.82442949541505 286.8270909152852,140.1865267138484 286.9562952014676,140.5841766183645\" fill=\"#143653\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"299,150 298.82518080587045,151.0395584540888 298.3083636611408,152.033683215379 297.4721359549996,152.93892626146237 296.35304485087084,153.71572412738698 295,154.33012701892218 293.4721359549996,154.75528258147577 291.83622770614124,154.97260947684137 290.16377229385876,154.97260947684137 288.5278640450004,154.75528258147577 287,154.33012701892218 285.64695514912916,153.71572412738698 284.5278640450004,152.93892626146237 283.6916363388592,152.033683215379 283.17481919412955,151.0395584540888 283,150 283.17481919412955,148.9604415459112 283.6916363388592,147.966316784621 284.5278640450004,147.06107373853763 285.64695514912916,146.28427587261302 287,145.66987298107782 288.5278640450004,145.24471741852423 290.16377229385876,145.02739052315863 291.83622770614124,145.02739052315863 293.4721359549996,145.24471741852423 295,145.66987298107782 296.35304485087084,146.28427587261302 297.4721359549996,147.06107373853763 298.3083636611408,147.966316784621 298.82518080587045,148.9604415459112\" fill=\"#eab386\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"40\" y=\"220\" font-size=\"16\" font-weight=\"700\" fill=\"#143653\">Grass</text><text x=\"231\" y=\"220\" font-size=\"16\" font-weight=\"700\" fill=\"#143653\">Goat</text></svg>",
+    "references": []
+  },
+  {
+    "item_id": "LS2-JHS-123",
+    "set": null,
+    "number": "123",
+    "competency_id": "LC25",
+    "level": "Proficient",
+    "domain": "Life Science",
+    "focus": "Classifying a Philippine bird and tree using dated records",
+    "difficulty": "Easy",
+    "cognitive": "Understand / Remember",
+    "stimulus": "Classroom digest of Philippine records. Philippine eagle (Pithecophaga jefferyi) — CR, DENR 2019. Almaciga (Agathis philippinensis) — VU, Bulacan plan citing DENR 2017. CR means Critically Endangered. VU means Vulnerable.",
+    "question": "Using these records, which labels belong on the eagle and the tree, in that order?",
+    "A": "Vulnerable, then Vulnerable",
+    "B": "Critically Endangered, then Vulnerable",
+    "C": "Vulnerable, then Critically Endangered",
+    "D": "Critically Endangered, then Critically Endangered",
+    "answer": "B",
+    "correct_text": "Critically Endangered, then Vulnerable",
+    "feedback_correct": "Tama! The eagle carries the code CR and the tree carries VU.",
+    "feedback_incorrect": "Subukan muli. Ihambing ang kodigo ng bawat uri sa gabay.",
+    "explanation": "The eagle carries the code CR and the tree carries VU. Gamitin ang kategorya at petsa ng bawat tala. Maaaring magbago ang mga pagtatasa sa paglipas ng panahon.",
+    "cg_pages": "16",
+    "review_status": "Approved extra practice",
+    "svg": "<svg class=\"stimulus-figure\" xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"235\" viewBox=\"0 0 320 235\" role=\"img\" aria-label=\"Classroom digest of Philippine records. Philippine eagle (Pithecophaga jefferyi) — CR, DENR 2019. Almaciga (Agathis philippinensis) — VU, Bulacan plan citing DENR 2017. CR means Critically Endangered. VU means Vulnerable.\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"235\" fill=\"#eaf4fa\"/><rect x=\"0\" y=\"0\" width=\"320\" height=\"34\" fill=\"#143653\"/><text x=\"12\" y=\"23\" font-size=\"16\" font-weight=\"700\" fill=\"#ffffff\">Philippine species • Source cards</text><rect x=\"10\" y=\"44\" width=\"300\" height=\"68\" fill=\"#ffffff\"/><text x=\"20\" y=\"64\" font-size=\"16\" font-weight=\"700\" fill=\"#143653\">Philippine eagle</text><text x=\"20\" y=\"84\" font-size=\"14\" font-weight=\"400\" fill=\"#143653\">Pithecophaga jefferyi</text><text x=\"20\" y=\"101\" font-size=\"12\" font-weight=\"400\" fill=\"#4c6272\">DENR • 2019</text><rect x=\"246\" y=\"57\" width=\"50\" height=\"40\" fill=\"#d4f0e6\"/><text x=\"257\" y=\"83\" font-size=\"18\" font-weight=\"700\" fill=\"#087263\">CR</text><rect x=\"10\" y=\"119\" width=\"300\" height=\"68\" fill=\"#ffffff\"/><text x=\"20\" y=\"139\" font-size=\"16\" font-weight=\"700\" fill=\"#143653\">Almaciga tree</text><text x=\"20\" y=\"159\" font-size=\"14\" font-weight=\"400\" fill=\"#143653\">Agathis philippinensis</text><text x=\"20\" y=\"176\" font-size=\"12\" font-weight=\"400\" fill=\"#4c6272\">Bulacan plan • DENR 2017</text><rect x=\"246\" y=\"132\" width=\"50\" height=\"40\" fill=\"#d4f0e6\"/><text x=\"257\" y=\"158\" font-size=\"18\" font-weight=\"700\" fill=\"#087263\">VU</text><text x=\"16\" y=\"206\" font-size=\"14\" font-weight=\"700\" fill=\"#143653\">CR   Critically Endangered</text><text x=\"16\" y=\"225\" font-size=\"14\" font-weight=\"700\" fill=\"#143653\">VU   Vulnerable</text></svg>",
+    "references": [
+      [
+        "DENR Administrative Order 2019-09 · p. 3",
+        "https://elibrary.bmb.gov.ph/elibrary/wp-content/uploads/2023/05/dao2019-09.pdf#page=3"
+      ],
+      [
+        "Bulacan provincial plan 2024–2036 · p. 171",
+        "https://bulacan.gov.ph/wp-content/uploads/2025/04/BulacanPDPFP_2024-2036.pdf#page=171"
+      ]
+    ]
+  },
+  {
+    "item_id": "LS2-JHS-124",
+    "set": null,
+    "number": "124",
+    "competency_id": "LC33",
+    "level": "Proficient",
+    "domain": "Force, Motion, and Energy",
+    "focus": "Thermoelectric conversion using a source diagram",
+    "difficulty": "Moderate",
+    "cognitive": "Apply / Interpret",
+    "stimulus": "Science digest adapted from NASA. A thermoelectric generator has junctions between different materials. A temperature difference across the joined materials produces a voltage. The device is connected to a lamp.",
+    "question": "The hot side stays at the same temperature while the cooler side warms to match it. What happens to the voltage produced by the temperature difference?",
+    "A": "It doubles because both sides are hot.",
+    "B": "It reverses as the cooler side warms up.",
+    "C": "It stays steady because one side stays hot.",
+    "D": "It falls to zero when the two temperatures match.",
+    "answer": "D",
+    "correct_text": "It falls to zero when the two temperatures match.",
+    "feedback_correct": "Tama! The device needs a temperature difference to produce this voltage.",
+    "feedback_incorrect": "Subukan muli. Ihambing ang temperatura ng dalawang panig.",
+    "explanation": "The device needs a temperature difference to produce this voltage. Kapag magkapareho ang temperatura ng dalawang panig, nawawala ang boltahe mula sa pagkakaibang iyon.",
+    "cg_pages": "20",
+    "review_status": "Approved extra practice",
+    "svg": "<svg class=\"stimulus-figure\" xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"267\" viewBox=\"0 0 320 267\" role=\"img\" aria-label=\"Science digest adapted from NASA. A thermoelectric generator has junctions between different materials. A temperature difference across the joined materials produces a voltage. The device is connected to a lamp.\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"267\" fill=\"#eaf4fa\"/><rect x=\"0\" y=\"0\" width=\"320\" height=\"34\" fill=\"#143653\"/><text x=\"12\" y=\"23\" font-size=\"16\" font-weight=\"700\" fill=\"#ffffff\">Thermoelectric generator</text><rect x=\"10\" y=\"44\" width=\"300\" height=\"67\" fill=\"#ffffff\"/><text x=\"18\" y=\"64\" font-size=\"14\" font-weight=\"700\" fill=\"#143653\">Science digest  /  NASA</text><text x=\"18\" y=\"84\" font-size=\"14\" font-weight=\"400\" fill=\"#143653\">A temperature difference across the</text><text x=\"18\" y=\"101\" font-size=\"14\" font-weight=\"400\" fill=\"#143653\">joined materials produces a voltage.</text><rect x=\"17\" y=\"129\" width=\"159\" height=\"21\" fill=\"#aa4626\"/><text x=\"68\" y=\"144\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">Hot side</text><rect x=\"17\" y=\"196\" width=\"159\" height=\"21\" fill=\"#256496\"/><text x=\"58\" y=\"211\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">Cooler side</text><rect x=\"52\" y=\"154\" width=\"19\" height=\"36\" fill=\"#087263\"/><rect x=\"115\" y=\"154\" width=\"19\" height=\"36\" fill=\"#4c6272\"/><rect x=\"52\" y=\"152\" width=\"82\" height=\"5\" fill=\"#143653\"/><polyline points=\"61,190 61,193 11,193 11,120 265,120 265,145\" fill=\"none\" stroke=\"#143653\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"124,190 230,190 230,201 265,201 265,185\" fill=\"none\" stroke=\"#143653\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"285,162 284.5629520146761,166.1582338163552 283.270909152852,170.134732861516 281.180339887499,173.75570504584945 278.38261212717714,176.86289650954788 275,179.32050807568876 271.180339887499,181.02113032590307 267.09056926535305,181.89043790736548 262.90943073464695,181.89043790736548 258.819660112501,181.02113032590307 255,179.32050807568876 251.61738787282283,176.86289650954788 248.81966011250105,173.75570504584945 246.72909084714797,170.134732861516 245.4370479853239,166.1582338163552 245,162 245.4370479853239,157.8417661836448 246.72909084714797,153.865267138484 248.81966011250105,150.24429495415055 251.61738787282283,147.13710349045212 255,144.67949192431124 258.819660112501,142.97886967409693 262.9094307346469,142.10956209263452 267.09056926535305,142.10956209263452 271.1803398874989,142.97886967409693 275,144.67949192431124 278.38261212717714,147.13710349045212 281.1803398874989,150.24429495415052 283.270909152852,153.865267138484 284.5629520146761,157.8417661836448\" fill=\"#e2a52b\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"281,162 280.6503616117409,165.32658705308415 279.61672732228163,168.5077862892128 277.94427190999915,171.40456403667957 275.70608970174175,173.8903172076383 273,175.85640646055103 269.94427190999915,177.21690426072246 266.67245541228243,177.91235032589236 263.32754458771757,177.91235032589236 260.05572809000085,177.21690426072246 257,175.85640646055103 254.29391029825828,173.8903172076383 252.05572809000085,171.40456403667957 250.3832726777184,168.5077862892128 249.3496383882591,165.32658705308415 249,162 249.3496383882591,158.67341294691585 250.3832726777184,155.49221371078718 252.05572809000085,152.59543596332043 254.29391029825825,150.1096827923617 257,148.14359353944897 260.05572809000085,146.78309573927754 263.3275445877175,146.08764967410764 266.67245541228243,146.08764967410764 269.94427190999915,146.78309573927754 273,148.14359353944897 275.70608970174175,150.1096827923617 277.94427190999915,152.59543596332043 279.61672732228163,155.4922137107872 280.6503616117409,158.67341294691585\" fill=\"#ffec9c\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"256\" y=\"178\" width=\"18\" height=\"8\" fill=\"#143653\"/><text x=\"247\" y=\"221\" font-size=\"14\" font-weight=\"700\" fill=\"#143653\">Lamp</text><text x=\"14\" y=\"249\" font-size=\"14\" font-weight=\"400\" fill=\"#143653\">Two different materials form the junction.</text></svg>",
+    "references": [
+      [
+        "NASA Science · The Seebeck effect",
+        "https://science.nasa.gov/resource/how-does-a-radioisotope-thermoelectric-generator-rtg-work-the-seebeck-effect/"
+      ]
+    ]
+  },
+  {
+    "item_id": "LS2-JHS-125",
+    "set": null,
+    "number": "125",
+    "competency_id": "LC35",
+    "level": "Proficient",
+    "domain": "Force, Motion, and Energy",
+    "focus": "Examples of positive mechanical work in the community",
+    "difficulty": "Easy",
+    "cognitive": "Understand / Remember",
+    "stimulus": "At the learning center, four volunteers handle a box. One pushes against a stuck box. One holds it still. One lifts it. One supports it from below while walking on level ground at a constant height.",
+    "question": "In which case does the stated force do positive mechanical work on the box?",
+    "A": "An upward lift as the box rises.",
+    "B": "An upward hold on a box at rest.",
+    "C": "A push on a box that stays stuck.",
+    "D": "An upward force during a level carry.",
+    "answer": "A",
+    "correct_text": "An upward lift as the box rises.",
+    "feedback_correct": "Tama! The upward lifting force acts in the direction the box moves.",
+    "feedback_incorrect": "Subukan muli. Tingnan kung gumalaw ang bagay sa direksiyon ng puwersa.",
+    "explanation": "The upward lifting force acts in the direction the box moves. Kapag walang galaw o patayo sa galaw ang puwersa, walang mekanikal na trabaho ang puwersang iyon.",
+    "cg_pages": "21",
+    "review_status": "Approved extra practice",
+    "svg": "<svg class=\"stimulus-figure\" xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"264\" viewBox=\"0 0 320 264\" role=\"img\" aria-label=\"At the learning center, four volunteers handle a box. One pushes against a stuck box. One holds it still. One lifts it. One supports it from below while walking on level ground at a constant height.\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"264\" fill=\"#eaf4fa\"/><rect x=\"0\" y=\"0\" width=\"320\" height=\"34\" fill=\"#143653\"/><text x=\"12\" y=\"23\" font-size=\"16\" font-weight=\"700\" fill=\"#ffffff\">Volunteer tasks • Same box</text><rect x=\"9\" y=\"43\" width=\"148\" height=\"103\" fill=\"#ffffff\"/><text x=\"21\" y=\"62\" font-size=\"14\" font-weight=\"700\" fill=\"#143653\">Stuck box</text><rect x=\"40\" y=\"88\" width=\"38\" height=\"30\" fill=\"#c88748\"/><rect x=\"55\" y=\"88\" width=\"8\" height=\"30\" fill=\"#ffdda0\"/><rect x=\"78\" y=\"77\" width=\"6\" height=\"50\" fill=\"#4c6272\"/><polyline points=\"14,102 33,102\" fill=\"none\" stroke=\"#aa4626\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"39,102 30.3218082032235,97.03119862156264 30.3218082032235,106.96880137843736\" fill=\"#aa4626\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"89\" y=\"106\" font-size=\"13\" font-weight=\"400\" fill=\"#143653\">At rest</text><text x=\"36\" y=\"139\" font-size=\"12\" font-weight=\"700\" fill=\"#aa4626\">Force</text><rect x=\"162\" y=\"43\" width=\"148\" height=\"103\" fill=\"#ffffff\"/><text x=\"174\" y=\"62\" font-size=\"14\" font-weight=\"700\" fill=\"#143653\">Held still</text><rect x=\"193\" y=\"88\" width=\"38\" height=\"30\" fill=\"#c88748\"/><rect x=\"208\" y=\"88\" width=\"8\" height=\"30\" fill=\"#ffdda0\"/><polyline points=\"212,124 212,85\" fill=\"none\" stroke=\"#aa4626\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"212,79 207.03119862156262,87.6781917967765 216.96880137843738,87.6781917967765\" fill=\"#aa4626\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"242\" y=\"106\" font-size=\"13\" font-weight=\"400\" fill=\"#143653\">At rest</text><text x=\"189\" y=\"139\" font-size=\"12\" font-weight=\"700\" fill=\"#aa4626\">Force</text><rect x=\"9\" y=\"152\" width=\"148\" height=\"103\" fill=\"#ffffff\"/><text x=\"21\" y=\"171\" font-size=\"14\" font-weight=\"700\" fill=\"#143653\">Lifted up</text><rect x=\"40\" y=\"197\" width=\"38\" height=\"30\" fill=\"#c88748\"/><rect x=\"55\" y=\"197\" width=\"8\" height=\"30\" fill=\"#ffdda0\"/><polyline points=\"59,233 59,194\" fill=\"none\" stroke=\"#aa4626\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"59,188 54.03119862156263,196.6781917967765 63.96880137843737,196.6781917967765\" fill=\"#aa4626\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"117,230 117,192\" fill=\"none\" stroke=\"#087263\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"117,186 112.03119862156264,194.6781917967765 121.96880137843736,194.6781917967765\" fill=\"#087263\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"36\" y=\"248\" font-size=\"12\" font-weight=\"700\" fill=\"#aa4626\">Force</text><text x=\"94\" y=\"248\" font-size=\"12\" font-weight=\"700\" fill=\"#087263\">Motion</text><rect x=\"162\" y=\"152\" width=\"148\" height=\"103\" fill=\"#ffffff\"/><text x=\"174\" y=\"171\" font-size=\"14\" font-weight=\"700\" fill=\"#143653\">Carried level</text><rect x=\"193\" y=\"197\" width=\"38\" height=\"30\" fill=\"#c88748\"/><rect x=\"208\" y=\"197\" width=\"8\" height=\"30\" fill=\"#ffdda0\"/><polyline points=\"212,233 212,194\" fill=\"none\" stroke=\"#aa4626\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"212,188 207.03119862156262,196.6781917967765 216.96880137843738,196.6781917967765\" fill=\"#aa4626\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"246,212 291,212\" fill=\"none\" stroke=\"#087263\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"297,212 288.3218082032235,207.03119862156262 288.3218082032235,216.96880137843738\" fill=\"#087263\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"189\" y=\"248\" font-size=\"12\" font-weight=\"700\" fill=\"#aa4626\">Force</text><text x=\"247\" y=\"248\" font-size=\"12\" font-weight=\"700\" fill=\"#087263\">Motion</text></svg>",
+    "references": []
+  },
+  {
+    "item_id": "LS2-JHS-126",
+    "set": null,
+    "number": "126",
+    "competency_id": "LC36",
+    "level": "Upper-Intermediate",
+    "domain": "Force, Motion, and Energy",
+    "focus": "Identifying an everyday community use of electricity",
+    "difficulty": "Easy",
+    "cognitive": "Understand / Remember",
+    "stimulus": "A diagram connects the grid to a pump, a well to the pump and the pump to a raised tank. Gravity carries water down from the tank to a tap above a bucket.",
+    "question": "Which part of this water service uses electricity directly?",
+    "A": "Running the water pump",
+    "B": "Opening the tap by hand",
+    "C": "Carrying a bucket by hand",
+    "D": "Letting water flow downhill",
+    "answer": "A",
+    "correct_text": "Running the water pump",
+    "feedback_correct": "Tama! The electric motor drives the pump.",
+    "feedback_incorrect": "Subukan muli. Hanapin ang kagamitang nagpapagalaw ng tubig.",
+    "explanation": "The electric motor drives the pump. Mula sa mataas na tangke, gravity ang nagpapadaloy ng tubig pababa sa gripo.",
+    "cg_pages": "21",
+    "review_status": "Approved extra practice",
+    "svg": "<svg class=\"stimulus-figure\" xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"239\" viewBox=\"0 0 320 239\" role=\"img\" aria-label=\"A diagram connects the grid to a pump, a well to the pump and the pump to a raised tank. Gravity carries water down from the tank to a tap above a bucket.\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"239\" fill=\"#eaf4fa\"/><rect x=\"0\" y=\"0\" width=\"320\" height=\"34\" fill=\"#143653\"/><text x=\"12\" y=\"23\" font-size=\"16\" font-weight=\"700\" fill=\"#ffffff\">Community water service</text><polyline points=\"16,209 303,209\" fill=\"none\" stroke=\"#4c6272\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"10\" y=\"50\" width=\"71\" height=\"34\" fill=\"#ffffff\"/><text x=\"30\" y=\"72\" font-size=\"15\" font-weight=\"700\" fill=\"#143653\">Grid</text><polyline points=\"47,84 47,174\" fill=\"none\" stroke=\"#143653\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"46,110 37,126 53,126 44,143\" fill=\"none\" stroke=\"#aa4626\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"20\" y=\"172\" width=\"56\" height=\"27\" fill=\"#087263\"/><polygon points=\"78,185 77.67221401100709,188.1186753622664 76.70318186463902,191.101049646137 75.13525491562422,193.8167787843871 73.03695909538287,196.1471723821609 70.5,197.99038105676658 67.63525491562422,199.2658477444273 64.5679269490148,199.9178284305241 61.4320730509852,199.9178284305241 58.36474508437579,199.2658477444273 55.5,197.99038105676658 52.96304090461713,196.14717238216093 50.86474508437579,193.8167787843871 49.296818135360986,191.101049646137 48.327785988992915,188.1186753622664 48,185 48.327785988992915,181.88132463773363 49.296818135360986,178.898950353863 50.864745084375784,176.18322121561292 52.963040904617124,173.8528276178391 55.49999999999999,172.00961894323342 58.364745084375784,170.7341522555727 61.43207305098519,170.0821715694759 64.56792694901479,170.0821715694759 67.6352549156242,170.7341522555727 70.5,172.00961894323342 73.03695909538288,173.8528276178391 75.13525491562422,176.1832212156129 76.70318186463902,178.898950353863 77.67221401100709,181.88132463773363\" fill=\"#31628a\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"70,185 69.84703320513664,186.45538183572432 69.3948182034982,187.8471565015306 68.66311896062463,189.11449676604732 67.68391424451201,190.20201377834175 66.5,191.06217782649108 65.16311896062463,191.65739561406608 63.731699242873574,191.9616532675779 62.268300757126426,191.9616532675779 60.83688103937537,191.65739561406608 59.5,191.06217782649108 58.316085755488,190.20201377834175 57.33688103937537,189.11449676604732 56.605181796501796,187.8471565015306 56.15296679486336,186.45538183572432 56,185 56.15296679486336,183.54461816427568 56.605181796501796,182.1528434984694 57.33688103937537,180.88550323395268 58.31608575548799,179.79798622165825 59.5,178.93782217350892 60.83688103937537,178.34260438593392 62.26830075712642,178.0383467324221 63.731699242873574,178.0383467324221 65.16311896062463,178.34260438593392 66.5,178.93782217350892 67.68391424451201,179.79798622165825 68.66311896062463,180.88550323395268 69.3948182034982,182.1528434984694 69.84703320513664,183.54461816427568\" fill=\"#eaf4fa\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"63,205 63,199\" fill=\"none\" stroke=\"#2877a6\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"9\" y=\"228\" font-size=\"13\" font-weight=\"400\" fill=\"#143653\">Well</text><text x=\"73\" y=\"193\" font-size=\"14\" font-weight=\"700\" fill=\"#143653\">Pump</text><polyline points=\"78,178 95,178 95,60 137,60\" fill=\"none\" stroke=\"#2877a6\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"95,147 95,115\" fill=\"none\" stroke=\"#143653\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"95,109 90.03119862156264,117.6781917967765 99.96880137843736,117.6781917967765\" fill=\"#143653\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"137\" y=\"54\" width=\"83\" height=\"66\" fill=\"#143653\"/><rect x=\"141\" y=\"58\" width=\"75\" height=\"57\" fill=\"#ffffff\"/><rect x=\"141\" y=\"72\" width=\"75\" height=\"43\" fill=\"#99d6ed\"/><text x=\"160\" y=\"97\" font-size=\"16\" font-weight=\"700\" fill=\"#143653\">Tank</text><rect x=\"143\" y=\"120\" width=\"6\" height=\"89\" fill=\"#4c6272\"/><rect x=\"207\" y=\"120\" width=\"6\" height=\"89\" fill=\"#4c6272\"/><polyline points=\"220,99 263,99 263,146 283,146 283,155\" fill=\"none\" stroke=\"#2877a6\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"263,108 263,130\" fill=\"none\" stroke=\"#143653\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"263,136 267.9688013784374,127.3218082032235 258.0311986215626,127.3218082032235\" fill=\"#143653\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"273\" y=\"133\" font-size=\"13\" font-weight=\"700\" fill=\"#143653\">Tap</text><polygon points=\"266,175 299,175 294,207 271,207\" fill=\"#087263\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"226\" y=\"81\" font-size=\"13\" font-weight=\"400\" fill=\"#143653\">Gravity flow</text><text x=\"260\" y=\"227\" font-size=\"13\" font-weight=\"400\" fill=\"#143653\">Bucket</text></svg>",
+    "references": []
+  },
+  {
+    "item_id": "LS2-JHS-127",
+    "set": null,
+    "number": "127",
+    "competency_id": "LC38",
+    "level": "Upper-Intermediate",
+    "domain": "Force, Motion, and Energy",
+    "focus": "Explaining a household electrical precaution",
+    "difficulty": "Easy",
+    "cognitive": "Understand / Remember",
+    "stimulus": "A household reminder near a countertop fan reads “Dry your hands before handling a plug.”",
+    "question": "Why does this precaution reduce the risk of electric shock?",
+    "A": "Dry skin reduces the voltage at the outlet.",
+    "B": "Dry skin offers more resistance to current.",
+    "C": "Dry skin prevents the plug from drawing power.",
+    "D": "Dry skin increases the resistance of the cord.",
+    "answer": "B",
+    "correct_text": "Dry skin offers more resistance to current.",
+    "feedback_correct": "Tama! Wet skin offers less resistance to electric current.",
+    "feedback_incorrect": "Subukan muli. Isipin kung paano naaapektuhan ng tubig ang resistansiya ng balat.",
+    "explanation": "Wet skin offers less resistance to electric current. Mas madaling dumaloy ang kuryente sa basang balat. Dry hands are only one precaution and do not make damaged equipment safe.",
+    "cg_pages": "22",
+    "review_status": "Approved extra practice",
+    "svg": "<svg class=\"stimulus-figure\" xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"193\" viewBox=\"0 0 320 193\" role=\"img\" aria-label=\"A household reminder near a countertop fan reads “Dry your hands before handling a plug.”\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"193\" fill=\"#eaf4fa\"/><rect x=\"0\" y=\"0\" width=\"320\" height=\"34\" fill=\"#143653\"/><text x=\"12\" y=\"23\" font-size=\"16\" font-weight=\"700\" fill=\"#ffffff\">At home • Safety reminder</text><rect x=\"12\" y=\"45\" width=\"296\" height=\"136\" fill=\"#ffffff\"/><rect x=\"18\" y=\"54\" width=\"284\" height=\"45\" fill=\"#fff0c9\"/><text x=\"27\" y=\"81\" font-size=\"14\" font-weight=\"700\" fill=\"#143653\">Dry your hands before handling a plug.</text><rect x=\"56\" y=\"127\" width=\"7\" height=\"36\" fill=\"#143653\"/><rect x=\"38\" y=\"161\" width=\"43\" height=\"5\" fill=\"#143653\"/><polygon points=\"87,130 86.38813282054656,135.82152734289727 84.57927281399282,141.3886260061224 81.65247584249853,146.45798706418924 77.73565697804803,150.80805511336703 73,154.2487113059643 67.65247584249853,156.6295824562643 61.9267969714943,157.84661307031166 56.07320302850571,157.84661307031166 50.347524157501475,156.6295824562643 45.00000000000001,154.2487113059643 40.26434302195198,150.80805511336706 36.347524157501475,146.45798706418924 33.42072718600717,141.3886260061224 31.61186717945344,135.82152734289727 31,130.00000000000003 31.61186717945344,124.17847265710274 33.42072718600718,118.61137399387759 36.34752415750147,113.54201293581076 40.26434302195196,109.19194488663297 44.999999999999986,105.75128869403572 50.34752415750147,103.3704175437357 56.07320302850568,102.15338692968835 61.926796971494284,102.15338692968834 67.65247584249852,103.3704175437357 73,105.75128869403572 77.73565697804804,109.19194488663297 81.65247584249852,113.54201293581075 84.57927281399283,118.61137399387759 86.38813282054656,124.17847265710274\" fill=\"#143653\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"84,130 83.45369001834514,135.19779227044398 81.83863644106502,140.168416076895 79.22542485937369,144.69463130731182 75.72826515897145,148.57862063693486 71.5,151.65063509461098 66.72542485937369,153.77641290737884 61.61321158169134,154.86304738420682 56.38678841830867,154.86304738420682 51.27457514062632,153.77641290737884 46.50000000000001,151.65063509461098 42.271734841028554,148.57862063693486 38.77457514062632,144.69463130731182 36.16136355893498,140.168416076895 34.54630998165486,135.19779227044398 34,130 34.54630998165486,124.80220772955602 36.16136355893498,119.831583923105 38.77457514062631,115.30536869268818 42.27173484102854,111.42137936306514 46.499999999999986,108.34936490538904 51.27457514062631,106.22358709262116 56.38678841830865,105.13695261579316 61.613211581691324,105.13695261579316 66.72542485937367,106.22358709262116 71.5,108.34936490538904 75.72826515897145,111.42137936306514 79.22542485937367,115.30536869268816 81.83863644106502,119.831583923105 83.45369001834514,124.80220772955603\" fill=\"#eaf4fa\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"80,130 79.82518080587045,131.66329352654208 79.3083636611408,133.2538931446064 78.47213595499957,134.7022820183398 77.35304485087087,135.94515860381915 76,136.9282032302755 74.47213595499957,137.60845213036123 72.83622770614123,137.95617516294618 71.16377229385877,137.95617516294618 69.52786404500043,137.60845213036123 68,136.9282032302755 66.64695514912914,135.94515860381915 65.52786404500043,134.7022820183398 64.6916363388592,133.2538931446064 64.17481919412955,131.66329352654208 64,130 64.17481919412955,128.33670647345792 64.6916363388592,126.74610685539359 65.52786404500043,125.29771798166021 66.64695514912913,124.05484139618085 68,123.07179676972449 69.52786404500041,122.39154786963877 71.16377229385877,122.04382483705382 72.83622770614123,122.04382483705382 74.47213595499957,122.39154786963877 76,123.07179676972449 77.35304485087087,124.05484139618085 78.47213595499957,125.29771798166021 79.3083636611408,126.7461068553936 79.82518080587045,128.33670647345792\" fill=\"#087263\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"60.50444870045329,141.26089753594079 60.329629506323734,142.92419106248286 59.8128123615941,144.51479068054718 58.97658465545287,145.96317955428057 57.857493551324154,147.20605613975994 56.50444870045329,148.18910076621628 54.97658465545287,148.869349666302 53.34067640659452,149.21707269888697 51.66822099431206,149.21707269888697 50.03231274545371,148.869349666302 48.50444870045329,148.18910076621628 47.15140384958242,147.20605613975994 46.03231274545371,145.96317955428057 45.19608503931248,144.51479068054718 44.67926789458284,142.92419106248286 44.50444870045329,141.26089753594079 44.67926789458284,139.5976040093987 45.19608503931248,138.0070043913344 46.03231274545371,136.558615517601 47.15140384958242,135.31573893212163 48.50444870045328,134.33269430566529 50.03231274545371,133.65244540557956 51.66822099431205,133.3047223729946 53.34067640659451,133.3047223729946 54.97658465545287,133.65244540557956 56.50444870045329,134.33269430566529 57.857493551324154,135.31573893212163 58.97658465545287,136.558615517601 59.8128123615941,138.0070043913344 60.329629506323734,139.5976040093987\" fill=\"#087263\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"60.50236208682779,118.74030632968609 60.32754289269823,120.40359985622817 59.8107257479686,121.99419947429249 58.97449804182737,123.44258834802588 57.85540693769865,124.68546493350524 56.50236208682779,125.6685095599616 54.97449804182737,126.34875846004732 53.33858979296902,126.69648149263227 51.66613438068656,126.69648149263227 50.03022613182821,126.34875846004732 48.50236208682779,125.6685095599616 47.14931723595692,124.68546493350524 46.03022613182821,123.44258834802588 45.19399842568698,121.99419947429249 44.67718128095734,120.40359985622817 44.50236208682779,118.74030632968609 44.67718128095734,117.07701280314402 45.19399842568698,115.48641318507968 46.03022613182821,114.0380243113463 47.14931723595692,112.79514772586694 48.50236208682779,111.81210309941058 50.03022613182821,111.13185419932486 51.66613438068655,110.78413116673991 53.33858979296901,110.78413116673991 54.97449804182737,111.13185419932486 56.50236208682779,111.81210309941058 57.85540693769865,112.79514772586694 58.97449804182737,114.0380243113463 59.8107257479686,115.4864131850797 60.32754289269823,117.07701280314402\" fill=\"#087263\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"64,130 63.89073800366903,131.0395584540888 63.56772728821301,132.033683215379 63.045084971874736,132.93892626146237 62.34565303179429,133.71572412738698 61.5,134.33012701892218 60.545084971874736,134.75528258147577 59.52264231633827,134.97260947684137 58.47735768366174,134.97260947684137 57.454915028125264,134.75528258147577 56.5,134.33012701892218 55.65434696820571,133.71572412738698 54.954915028125264,132.93892626146237 54.43227271178699,132.033683215379 54.10926199633097,131.0395584540888 54,130 54.10926199633097,128.9604415459112 54.43227271178699,127.966316784621 54.954915028125264,127.06107373853763 55.65434696820571,126.28427587261302 56.5,125.6698729810778 57.454915028125264,125.24471741852423 58.47735768366173,125.02739052315863 59.52264231633826,125.02739052315863 60.545084971874736,125.24471741852423 61.5,125.6698729810778 62.34565303179429,126.28427587261302 63.045084971874736,127.06107373853763 63.56772728821301,127.966316784621 63.89073800366903,128.9604415459112\" fill=\"#143653\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"80,163 122,163 136,147 186,147\" fill=\"none\" stroke=\"#143653\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"182\" y=\"135\" width=\"31\" height=\"24\" fill=\"#143653\"/><rect x=\"213\" y=\"140\" width=\"12\" height=\"4\" fill=\"#4c6272\"/><rect x=\"213\" y=\"152\" width=\"12\" height=\"4\" fill=\"#4c6272\"/><rect x=\"253\" y=\"113\" width=\"37\" height=\"51\" fill=\"#d4e0e6\"/><rect x=\"262\" y=\"130\" width=\"4\" height=\"13\" fill=\"#143653\"/><rect x=\"278\" y=\"130\" width=\"4\" height=\"13\" fill=\"#143653\"/></svg>",
+    "references": [
+      [
+        "OSHA · Electrical safety",
+        "https://www.osha.gov/etools/hospitals/hospital-wide-hazards/electrical-safety"
+      ],
+      [
+        "OSHA training material · Body resistance and moisture",
+        "https://www.osha.gov/sites/default/files/2020-11/Train-the-Trainer_Electrical_binder-English.pdf#page=52"
+      ]
+    ]
+  },
+  {
+    "item_id": "LS2-JHS-128",
+    "set": null,
+    "number": "128",
+    "competency_id": "LC39",
+    "level": "Proficient",
+    "domain": "Force, Motion, and Energy",
+    "focus": "Recognizing infrared radiation in a remote control",
+    "difficulty": "Easy",
+    "cognitive": "Understand / Remember",
+    "stimulus": "A TV remote sends invisible light just beyond the red end of visible light. The diagram orders ultraviolet, visible light from violet to red, infrared and microwaves by increasing wavelength.",
+    "question": "Which electromagnetic wave carries the signal from this remote?",
+    "A": "X-rays",
+    "B": "Infrared",
+    "C": "Microwaves",
+    "D": "Ultraviolet",
+    "answer": "B",
+    "correct_text": "Infrared",
+    "feedback_correct": "Tama! Infrared lies immediately beyond visible red on the longer-wavelength side.",
+    "feedback_incorrect": "Subukan muli. Tukuyin kung aling alon ang katabi ng pula sa ipinakitang panig.",
+    "explanation": "Infrared lies immediately beyond visible red on the longer-wavelength side. Ito ang ginagamit ng remote na nasa larawan kahit hindi natin nakikita ang sinag.",
+    "cg_pages": "22",
+    "review_status": "Approved extra practice",
+    "svg": "<svg class=\"stimulus-figure\" xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"236\" viewBox=\"0 0 320 236\" role=\"img\" aria-label=\"A TV remote sends invisible light just beyond the red end of visible light. The diagram orders ultraviolet, visible light from violet to red, infrared and microwaves by increasing wavelength.\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"236\" fill=\"#eaf4fa\"/><rect x=\"0\" y=\"0\" width=\"320\" height=\"34\" fill=\"#143653\"/><text x=\"12\" y=\"23\" font-size=\"16\" font-weight=\"700\" fill=\"#ffffff\">Changing a TV channel</text><rect x=\"18\" y=\"79\" width=\"66\" height=\"25\" fill=\"#143653\"/><polygon points=\"36,91 35.89073800366903,92.03955845408879 35.56772728821301,93.033683215379 35.045084971874736,93.93892626146237 34.34565303179429,94.71572412738698 33.5,95.3301270189222 32.545084971874736,95.75528258147577 31.522642316338267,95.97260947684137 30.477357683661733,95.97260947684137 29.454915028125264,95.75528258147577 28.5,95.3301270189222 27.65434696820571,94.71572412738698 26.954915028125264,93.93892626146237 26.432272711786993,93.033683215379 26.10926199633097,92.03955845408879 26,91 26.10926199633097,89.96044154591121 26.432272711786997,88.966316784621 26.954915028125264,88.06107373853763 27.654346968205708,87.28427587261302 28.499999999999996,86.6698729810778 29.454915028125264,86.24471741852423 30.47735768366173,86.02739052315863 31.522642316338263,86.02739052315863 32.545084971874736,86.24471741852423 33.5,86.6698729810778 34.34565303179429,87.28427587261302 35.045084971874736,88.06107373853763 35.56772728821301,88.966316784621 35.89073800366903,89.96044154591121\" fill=\"#aa4626\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"44\" y=\"87\" width=\"5\" height=\"8\" fill=\"#ffffff\"/><rect x=\"54\" y=\"87\" width=\"5\" height=\"8\" fill=\"#ffffff\"/><rect x=\"64\" y=\"87\" width=\"5\" height=\"8\" fill=\"#ffffff\"/><rect x=\"74\" y=\"87\" width=\"5\" height=\"8\" fill=\"#ffffff\"/><rect x=\"203\" y=\"50\" width=\"99\" height=\"69\" fill=\"#143653\"/><rect x=\"208\" y=\"55\" width=\"89\" height=\"56\" fill=\"#cae7ee\"/><text x=\"241\" y=\"89\" font-size=\"19\" font-weight=\"700\" fill=\"#143653\">TV</text><rect x=\"245\" y=\"117\" width=\"13\" height=\"10\" fill=\"#143653\"/><rect x=\"230\" y=\"126\" width=\"42\" height=\"4\" fill=\"#143653\"/><polyline points=\"91,91 188,91\" fill=\"none\" stroke=\"#087263\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"194,91 185.3218082032235,86.03119862156264 185.3218082032235,95.96880137843736\" fill=\"#087263\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"100\" y=\"77\" font-size=\"13\" font-weight=\"700\" fill=\"#143653\">Invisible light</text><text x=\"20\" y=\"142\" font-size=\"14\" font-weight=\"400\" fill=\"#143653\">Just beyond the red end of visible light</text><text x=\"138\" y=\"159\" font-size=\"12\" font-weight=\"700\" fill=\"#aa4626\">Red</text><rect x=\"7\" y=\"163\" width=\"75\" height=\"34\" fill=\"#ffffff\"/><text x=\"12\" y=\"184\" font-size=\"12\" font-weight=\"700\" fill=\"#143653\">Ultraviolet</text><rect x=\"84\" y=\"163\" width=\"75\" height=\"34\" fill=\"#ffdfa1\"/><text x=\"89\" y=\"184\" font-size=\"12\" font-weight=\"700\" fill=\"#143653\">Visible</text><rect x=\"161\" y=\"163\" width=\"75\" height=\"34\" fill=\"#ffffff\"/><text x=\"166\" y=\"184\" font-size=\"12\" font-weight=\"700\" fill=\"#143653\">Infrared</text><rect x=\"238\" y=\"163\" width=\"75\" height=\"34\" fill=\"#ffffff\"/><text x=\"243\" y=\"184\" font-size=\"12\" font-weight=\"700\" fill=\"#143653\">Microwaves</text><rect x=\"147\" y=\"163\" width=\"12\" height=\"34\" fill=\"#b73520\"/><polyline points=\"14,208 298,208\" fill=\"none\" stroke=\"#143653\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"304,208 295.3218082032235,203.03119862156262 295.3218082032235,212.96880137843738\" fill=\"#143653\" stroke=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"83\" y=\"229\" font-size=\"14\" font-weight=\"400\" fill=\"#143653\">Increasing wavelength</text></svg>",
+    "references": [
+      [
+        "NASA Science · Infrared waves",
+        "https://science.nasa.gov/ems/07_infraredwaves/"
+      ]
+    ]
+  }
+]
+</script>
+<script>
+const $=id=>document.getElementById(id)
+const items=JSON.parse($('items').textContent)
+const key='alskwela:extra:'+items[0].item_id
+let answers={}, current=0
+try{
+ const saved=JSON.parse(localStorage.getItem(key))
+ if(saved && items[saved.current] && saved.answers){
+   current=saved.current
+   answers=saved.answers
+ }
+}catch{}
+function save(){
+ const count=items.filter(q=>answers[q.item_id]===q.answer).length
+ $('progress').textContent=count+' of '+items.length+' correct · Last answers on this device'
+ try{localStorage.setItem(key,JSON.stringify({current,answers}))}
+ catch{$('progress').textContent=count+' correct · Progress available only while this page is open.'}
+}
+function mark(q,choice){
+ const right=choice===q.answer
+ answers[q.item_id]=choice
+ for(const button of $('choices').children){
+   button.setAttribute('aria-pressed',String(button.value===choice))
+ }
+ $('feedback').className=right?'correct':''
+ $('feedback').textContent=right?'Tama! '+q.explanation:q.feedback_incorrect
+ save()
+}
+function render(i){
+ current=i
+ const q=items[i]
+ $('jump').selectedIndex=i
+ $('prev').disabled=i===0
+ $('next').disabled=i===items.length-1
+ $('info').textContent=q.item_id+' · '+q.domain
+ $('figure').innerHTML=q.svg
+ $('stem').textContent=q.question
+ $('choices').replaceChildren()
+ $('feedback').textContent=''
+ const order=Array.from('ABCD')
+ for(let j=3;j>0;j--){
+   const k=Math.floor(Math.random()*(j+1))
+   ;[order[j],order[k]]=[order[k],order[j]]
+ }
+ order.forEach((letter,index)=>{
+   const button=document.createElement('button')
+   button.className='choice'
+   button.value=letter
+   button.textContent='ABCD'[index]+'. '+q[letter]
+   button.setAttribute('aria-pressed','false')
+   button.onclick=()=>mark(q,letter)
+   $('choices').append(button)
+ })
+ if(order.includes(answers[q.item_id]))mark(q,answers[q.item_id])
+ else save()
+}
+items.forEach((q,i)=>$('jump').add(new Option('Item '+(i+1)+' of '+items.length)))
+$('nav').hidden=items.length===1
+$('prev').onclick=()=>render(current-1)
+$('next').onclick=()=>render(current+1)
+$('jump').onchange=()=>render($('jump').selectedIndex)
+render(current)
+
+</script></html>
