@@ -1,7 +1,7 @@
 /* ALSKwela bank-ready v4.0 — pre-cache foundation and expansion sets. */
-const CACHE="alskwela-ae2027-jhs-ls2science-illustrated-v4-2-0";
+const CACHE="alskwela-ae2027-jhs-ls2science-illustrated-v4-3-0";
 const PREFIX="alskwela-ae2027-jhs-ls2science-";
-const VERSION='4.2.0';
+const VERSION='4.3.0';
 const ROOT=new URL(self.registration.scope);
 const ASSETS=['./practice.html','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./verify-update-v3.html','./report-v3-check.json','./bank/expansion-loader.js','./bank/manifest.json','./bank/foundation.json','./bank/stimulus-figures.js'];
 async function cacheOne(cache,path){
@@ -13,9 +13,12 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);
  for(const path of ASSETS)await cacheOne(cache,path);
  const manifest=await (await cache.match(new URL('./bank/manifest.json',ROOT))).json();
- for(const set of manifest.sets||[]){
+ if(!manifest.sets?.some(set=>set.id==='D' && set.file==='bank/sets/set_D_v1.json'))throw Error('Set D unavailable');
+ for(const set of manifest.sets){
    if(!/^bank\/sets\/[A-Za-z0-9_-]+\.json$/.test(set.file))throw Error('Invalid bank set path');
-   await cacheOne(cache,'./'+set.file);
+   const response=await cacheOne(cache,'./'+set.file);
+   const bank=await response.json();
+   if(bank.set!==set.id || bank.items?.length!==40)throw Error('Incomplete question set');
  }
  const index=await cache.match(new URL('./index.html',ROOT).href);
  if(!(await index.clone().text()).includes("const appVersion='"+VERSION+"'"))throw Error('Reviewer version mismatch');

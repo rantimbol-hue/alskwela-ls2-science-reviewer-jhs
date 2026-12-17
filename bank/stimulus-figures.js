@@ -1,4 +1,4 @@
-/* JHS LS2 Science stimuli v4.2.0. Original classroom facsimiles, never live messages.
+/* JHS LS2 Science stimuli v4.3.0. Original classroom facsimiles, never live messages.
    Draw in the common 320-unit coordinate space used by SVG and the study PDF. */
 globalThis.ls2ScienceFigures = (() => {
   const figures=new Map();
@@ -687,4 +687,231 @@ globalThis.ls2ScienceFigures = (() => {
   });
   figures.get('LS2-JHS-119').previous={stimulus:"A coastal village records two high tides and two low tides over approximately one day.",figure:previous};
   return figures;
+})();
+
+// Set D, items 121–160. Other items use the bank stimulus directly.
+(function(){
+const navy='#143653',teal='#087263',sky='#eaf4fa',gold='#ffcc66',rust='#aa4626',mint='#d4f0e6',white='#ffffff',slate='#4c6272'
+function draw(n,g,v,ht){
+ const B=(x,y,w,h,c=white)=>g.box(x,y,w,h,c)
+ const T=(s,x,y,z=14,b=false,c=navy)=>g.label(s,x,y,z,b,c)
+ const L=(p,c=navy,w=2)=>g.path(p,{stroke:c,weight:w})
+ const F=(p,c)=>g.path(p,{fill:c,closed:true})
+ const O=(x,y,r,c,w=r)=>F(Array.from({length:30},(_,i)=>[x+w*Math.cos(i*Math.PI/15),y+r*Math.sin(i*Math.PI/15)]),c)
+ const A=(x,y,a,b,c=teal,w=3)=>{let t=Math.atan2(b-y,a-x);L([[x,y],[a-6*Math.cos(t),b-6*Math.sin(t)]],c,w);F([[a,b],...[.52,-.52].map(d=>[a-10*Math.cos(t+d),b-10*Math.sin(t+d)])],c)}
+ const title=(s,h)=>{B(0,0,320,h,sky);B(0,0,320,34,navy);T(s,12,23,16,true,white)}
+ if(n===2){
+ title('Carbon flow in a pasture',239)
+ B(46,45,228,36,white);T('Carbon dioxide in the air',65,68,15,true)
+ A(91,85,63,143);A(104,172,196,172);A(246,131,217,85)
+ ;[[60,104],[151,148],[256,99]].forEach(([x,y],i)=>{O(x,y,12,navy);T(String(i+1),x-4,y+5,14,true,white)})
+ B(20,192,82,6,'#855434')
+ for(let x=26;x<96;x+=10){F([[x,192],[x-7,149+x%13],[x+3,170],[x+11,146+x%12],[x+5,192]],x%3?teal:'#508539')}
+ const fur='#99502f'
+ for(let x of [216,223,257,265])L([[x,166],[x-3,194]],fur,5)
+ O(239,163,18,fur,34);L([[261,166],[273,142]],fur,14)
+ L([[211,160],[202,148]],fur,5);L([[274,139],[264,124]],navy,3);L([[282,140],[277,124]],navy,3)
+ O(280,144,12,fur,15);F([[273,140],[256,132],[264,143]],fur);O(285,141,2,navy);O(291,150,5,'#eab386',8)
+ T('Grass',40,220,16,true);T('Goat',231,220,16,true)
+ }
+ if(n===3){
+ title('Philippine species records',235)
+ ;[['Philippine eagle','Pithecophaga jefferyi','DENR • 2019','CR'],['Almaciga tree','Agathis philippinensis','Bulacan plan • DENR 2017','VU']].forEach(([a,b,c,d],i)=>{
+ let y=44+i*75;B(10,y,300,68);T(a,20,y+20,16,true);T(b,20,y+40,14);T(c,20,y+57,13,false,slate);B(246,y+13,50,40,mint);T(d,257,y+39,18,true,teal)})
+ T('CR   Critically Endangered',16,206,14,true);T('VU   Vulnerable',16,225,14,true)
+ }
+ if(n===4){
+ title('Thermoelectric generator',267)
+ B(10,44,300,67);T('Science digest  /  NASA',18,64,14,true)
+ T('A temperature difference across the',18,84);T('joined materials produces a voltage.',18,101)
+ B(16,125,135,48,rust);B(169,125,135,48,teal)
+ T('Hot side',45,155,16,true,white);T('Cooler side',192,155,16,true,white)
+ T('These are the two sides of a generator',14,201,14)
+ T('made of different materials. A lamp is',14,222,14)
+ T('connected to the generator.',14,243,14)
+ }
+ if(n===5){
+ title('Volunteer tasks • Same box',264)
+ ;['Stuck box','Held still','Lifted up','Carried level'].forEach((s,i)=>{
+ let x=9+153*(i%2),y=43+109*Math.floor(i/2)
+ B(x,y,148,103);T(s,x+12,y+19,14,true)
+ B(x+31,y+45,38,30,'#c88748');B(x+46,y+45,8,30,'#ffdda0')
+ if(i===0){B(x+69,y+34,6,50,slate);A(x+5,y+59,x+30,y+59,rust)}
+ else A(x+50,y+81,x+50,y+36,rust)
+ if(i<2)T('At rest',x+80,y+63,13)
+ if(i===2)A(x+108,y+78,x+108,y+34)
+ if(i===3)A(x+84,y+60,x+135,y+60)
+ T('Force',x+27,y+96,12,true,rust);if(i>=2)T('Motion',x+85,y+96,12,true,teal)})
+ }
+ if(n===6){
+ title('Community water service',239)
+ L([[16,209],[303,209]],slate,3)
+ B(10,50,71,34);T('Grid',30,72,15,true)
+ L([[47,84],[47,174]],navy,3)
+ L([[46,110],[37,126],[53,126],[44,143]],rust,3)
+ B(20,172,56,27,teal);O(63,185,15,'#31628a');O(63,185,7,sky)
+ L([[63,205],[63,199]],'#2877a6',6);T('Well',9,228,13);T('Pump',73,193,14,true)
+ L([[78,178],[95,178],[95,60],[137,60]],'#2877a6',5);A(95,147,95,109,navy)
+ B(137,54,83,66,navy);B(141,58,75,57,white);B(141,72,75,43,'#99d6ed');T('Tank',160,97,16,true)
+ for(let x of [143,207])B(x,120,6,89,slate)
+ L([[220,99],[263,99],[263,146],[283,146],[283,155]],'#2877a6',5);A(263,108,263,136,navy)
+ T('Tap',273,133,13,true);F([[266,175],[299,175],[294,207],[271,207]],teal)
+ T('Gravity flow',226,81,13);T('Bucket',260,227,13)
+ }
+ if(n<=8)return
+ const card=(s,x,y,w,c=white)=>{B(x,y,w,35,c);T(s,x+7,y+23,14,true)}
+ const row=(s,y)=>{let x=8;for(let [t,w] of s){card(t,x,y,w);x+=w+20;if(x<295)A(x-18,y+18,x-2,y+18)}}
+ if(!v.startsWith('@')){
+  const [caption,...lines]=v.split(';')
+  title(caption,ht)
+  const rows=lines.map(l=>l.split(','))
+  const widths=rows[0].map((_,j)=>Math.max(...rows.map(r=>r[j].length))+3)
+  const sum=widths.reduce((x,y)=>x+y)
+  rows.forEach((r,k)=>{
+   let x=5
+   r.forEach((val,j)=>{
+    let w=310*widths[j]/sum
+    B(x,40+37*k,w-1,36,k===0?teal:k%2?white:mint)
+    T(val,x+5,63+37*k,Math.min(14,(w-9)/(.57*val.length)),k===0||!j,k?navy:white)
+    x+=w
+   })
+  })
+  return
+ }
+ switch(n){
+ case 10:
+ title('Sealed pouch of oil • No air inside',ht)
+ for(const [x,y,w,h,t] of [[14,112,141,36,'Lying flat'],[202,65,59,92,'Hanging']]){
+ let points=[[x+9,y],[x+w-9,y],[x+w,y+h-10],[x+w-9,y+h],[x+9,y+h],[x,y+h-10]]
+ F(points,'#ffd375');L([...points,points[0]],navy,2)
+ L([[x+10,y+5],[x+w-10,y+5]],navy,2)
+ T(t,x+1,180,14,true)
+ }
+ T('Same amount and volume of oil',37,206,15)
+ break
+ case 22:
+ title('Food pathway',ht)
+ row([['Mouth',76],['Esophagus',105],['Stomach',81]],53)
+ A(266,91,266,132);card('X',238,135,55,mint);A(235,153,180,153);card('Large intestine',30,135,146)
+ break
+ case 26:
+ title('Garden • Arrows point to eaters',ht)
+ card('Plants',8,99,62);card('Aphids',89,53,100);card('Caterpillars',89,139,100)
+ card('Ladybugs',225,53,88);card('Birds',225,139,88)
+ A(71,108,88,71);A(71,123,88,155);A(190,71,223,71)
+ A(190,157,223,157);A(183,90,229,137)
+ T('Shrubs where birds nested were cleared.',10,204,14)
+ break
+ case 31:
+ title('Crate on a level floor',ht)
+ B(135,92,57,53,'#daac6e');L([[12,146],[308,146]],slate,3)
+ A(134,118,16,118);A(193,118,233,118,rust)
+ T('Pull 45 N',28,97,15,true);T('Friction 15 N',200,97,15,true)
+ T('Only horizontal forces are shown.',21,185,15)
+ break
+ case 35:
+ title('Ocean floor • Cross section',ht)
+ B(0,35,320,100,'#b6e0ee')
+ F([[0,110],[109,110],[157,78],[157,150],[0,150]],'#b78354')
+ F([[163,78],[211,110],[320,110],[320,150],[163,150]],'#b78354')
+ A(120,129,22,129,white,4);A(200,129,298,129,white,4)
+ T('Ridge',139,58,14,true);L([[160,61],[160,76]],navy)
+ T('Oceanic plate',17,174,14,true);T('Oceanic plate',207,174,14,true)
+ T('Arrows show plate motion.',62,204,14)
+ break
+ case 36:
+ title('Earthquake records • Model map',ht)
+ B(10,44,300,130,white)
+ L([[57,166],[135,96],[265,51]],navy,3)
+ for(let [x,y] of [[62,148],[94,142],[104,113],[142,106],[172,75],[196,86],[243,52],[281,144]])O(x,y,5,rust)
+ A(30,86,30,63,navy);T('N',24,60,13,true)
+ L([[19,195],[50,195]],navy,3);T('Fault',59,200,14,true)
+ O(162,195,5,rust);T('Epicenter',176,200,14,true)
+ break
+ case 38:
+ title('View from above • Not to scale',ht)
+ L([[42,102],[280,102]],slate,2)
+ O(46,102,32,gold);O(183,102,22,teal);O(280,102,11,slate)
+ T('Sun',32,162,16,true);T('Earth',164,162,16,true);T('Moon',260,162,16,true)
+ break
+ default:throw Error(n)
+ }
+}
+const illustrations = {
+  "2": {
+    "height": 239,
+    "description": "Carbon flow. Arrow 1 goes from carbon dioxide in the air to grass. Arrow 2 goes from grass to a goat that eats it. Arrow 3 goes from the goat back to carbon dioxide in the air."
+  },
+  "3": {
+    "height": 235,
+    "description": "Classroom digest of Philippine records. Philippine eagle (Pithecophaga jefferyi) — CR, DENR 2019. Almaciga (Agathis philippinensis) — VU, Bulacan plan citing DENR 2017. CR means Critically Endangered. VU means Vulnerable."
+  },
+  "4": {
+    "height": 267,
+    "description": "Science digest adapted from NASA. A thermoelectric generator has junctions between different materials. A temperature difference across the joined materials produces a voltage. The device is connected to a lamp."
+  },
+  "5": {
+    "height": 264,
+    "description": "At the learning center, four volunteers handle a box. One pushes against a stuck box. One holds it still. One lifts it. One supports it from below while walking on level ground at a constant height."
+  },
+  "6": {
+    "height": 239,
+    "description": "A diagram connects the grid to a pump, a well to the pump and the pump to a raised tank. Gravity carries water down from the tank to a tap above a bucket."
+  },
+  "10": {
+    "height": 222,
+    "description": "A sealed pouch holds cooking oil without air bubbles. It lies flat on a table and bulges at the bottom when hung up. The amount and volume of oil stay the same."
+  },
+  "13": {
+    "height": 194,
+    "description": "Two neutral atoms. Particle count Protons, Atom R 8, Atom S 8. Particle count Neutrons, Atom R 8, Atom S 10. Particle count Electrons, Atom R 8, Atom S 8.",
+    "table": "Two neutral atoms;Particle count,Atom R,Atom S;Protons,8,8;Neutrons,8,10;Electrons,8,8"
+  },
+  "20": {
+    "height": 231,
+    "description": "Microscope observations. Structure Nucleus, Sample P Present, Sample Q Present. Structure Cell membrane, Sample P Present, Sample Q Present. Structure Cytoplasm, Sample P Present, Sample Q Present. Structure Chloroplasts, Sample P Present, Sample Q Absent.",
+    "table": "Microscope observations;Structure,Sample P,Sample Q;Nucleus,Present,Present;Cell membrane,Present,Present;Cytoplasm,Present,Present;Chloroplasts,Present,Absent"
+  },
+  "22": {
+    "height": 222,
+    "description": "Food moves from the mouth to the esophagus, then to the stomach, through X and into the large intestine."
+  },
+  "26": {
+    "height": 222,
+    "description": "Garden vegetables feed aphids and caterpillars. Small birds eat both insects. Ladybugs also eat aphids. Birds decline after nesting shrubs are cleared."
+  },
+  "31": {
+    "height": 222,
+    "description": "On a level floor, a crate experiences a 45 N pull to the left and 15 N of friction to the right. These are the only horizontal forces."
+  },
+  "35": {
+    "height": 222,
+    "description": "A model shows a ridge between two oceanic plates. The arrow on the left plate points left and the arrow on the right plate points right."
+  },
+  "36": {
+    "height": 222,
+    "description": "A fault crosses a model map from southwest to northeast. Seven dots form a band along that diagonal. One dot lies far to the east. Each dot marks an earthquake epicenter."
+  },
+  "37": {
+    "height": 231,
+    "description": "Same earthquake. Observation Distance to fault, Site K 8 km, Site L 8 km. Observation Ground, Site K Rock, Site L Soft soil. Observation Building type, Site K Same, Site L Same. Observation Damage, Site K Minor, Site L Major.",
+    "table": "Same earthquake;Observation,Site K,Site L;Distance to fault,8 km,8 km;Ground,Rock,Soft soil;Building type,Same,Same;Damage,Minor,Major"
+  },
+  "38": {
+    "height": 222,
+    "description": "In a model viewed from above, the Sun, Earth and Moon are in a straight line with Earth between the Sun and Moon."
+  },
+  "39": {
+    "height": 194,
+    "description": "June rainfall during El Niño. Town P, Usual June 200 mm, This June 120 mm. Town Q, Usual June 100 mm, This June 90 mm. Town R, Usual June 150 mm, This June 150 mm.",
+    "table": "June rainfall during El Niño;Town,Usual June,This June;P,200 mm,120 mm;Q,100 mm,90 mm;R,150 mm,150 mm"
+  }
+};
+for(const [position,figure] of Object.entries(illustrations)){
+ const n=Number(position);
+ const {height,description,table='@'}=figure;
+ globalThis.ls2ScienceFigures.set('LS2-JHS-'+(120+n),{
+  width:320,height,description,draw:g=>draw(n,g,table,height)
+ });
+}
 })();
