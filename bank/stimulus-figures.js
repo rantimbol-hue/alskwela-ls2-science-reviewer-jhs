@@ -1,4 +1,4 @@
-/* JHS LS2 Science stimuli v4.3.0. Original classroom facsimiles, never live messages.
+/* JHS LS2 Science stimuli v4.3.1. Original classroom facsimiles, never live messages.
    Draw in the common 320-unit coordinate space used by SVG and the study PDF. */
 globalThis.ls2ScienceFigures = (() => {
   const figures=new Map();
@@ -235,6 +235,12 @@ globalThis.ls2ScienceFigures = (() => {
   green(22,'Covered leaves','Sunlight and water are available. A cover prevents carbon dioxide reaching leaves.','The farmer waters the plant regularly. The cover blocks carbon dioxide from reaching the leaves.',({sun,path,txt})=>{
     sun(39,36);path('105,113 105,18 210,18 210,113',stone,3);txt('Cover',220,40);
   });
+  // Keep the original caption for saved trials with the earlier question.
+  const previousSeedling=figures.get('LS2-JHS-022');
+  green(22,'Covered leaves','','The seedling has water and sunlight. The clear cover keeps fresh air from reaching the leaves.',({sun,path,txt})=>{
+    sun(39,36);path('105,121 105,18 210,18 210,121',stone,3);txt('Clear cover',216,40);
+  });
+  figures.get('LS2-JHS-022').previous={stimulus:"A farmer places a seedling in sunlight and waters it regularly, but leaves are covered so that carbon dioxide cannot reach them.",figure:previousSeedling};
   function grove({box,path,disc,sun,txt},n){
     box(0,93,320,72,sea);box(0,144,320,21,earth);if(n!==105)sun(278,30);
     for(let x of (n===105?[45]:[48,133,218])){
@@ -541,7 +547,7 @@ globalThis.ls2ScienceFigures = (() => {
   },132);
   diagram(87,'Water molecule','One oxygen bonded to two hydrogen atoms. Electron arrangement not shown.','',({path,disc,txt})=>{
     path('84,114 160,55 236,114',stone,12);disc(160,55,38,rust);txt('O',150,64,25,white);
-    for(let x of [84,236]){disc(x,114,25,navy);txt('H',75,122,22,white)}
+    for(let x of [84,236]){disc(x,114,25,navy);txt('H',x-9,122,22,white)}
   });
   diagram(88,'Electrical wire','Copper strands inside an insulating cover','',({box,path,txt})=>{
     box(9,57,169,44,blue);for(let i=0;i<5;i++)path([[178,63+i*8],[221,63+i*8],[294,50+i*14]],earth,6);
