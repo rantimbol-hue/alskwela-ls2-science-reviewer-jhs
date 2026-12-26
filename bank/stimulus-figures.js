@@ -1,4 +1,4 @@
-/* JHS LS2 Science stimuli v4.3.1. Original classroom facsimiles, never live messages.
+/* JHS LS2 Science stimuli v4.3.2. Original classroom facsimiles, never live messages.
    Draw in the common 320-unit coordinate space used by SVG and the study PDF. */
 globalThis.ls2ScienceFigures = (() => {
   const figures=new Map();
@@ -318,11 +318,11 @@ globalThis.ls2ScienceFigures = (() => {
   function houses({box,poly},x,y){
     box(x-20,y-27,40,27,cream);poly([[x-25,y-27],[x,y-49],[x+25,y-27]],rust);box(x-6,y-20,12,20,earth);
   }
-  diagram(34,'Barangay broadcast','A radio station sends news to distant homes','',p=>{
+  diagram(34,'Barangay broadcast','A local station broadcasts news to FM receivers in nearby homes.','',p=>{
     p.path('21,141 55,35 89,141 33,104 77,104 21,141',navy,4);p.disc(55,35,8,rust);
     for(let j=1;j<=3;j++)p.path([[56+24*j,16],[63+24*j,38],[56+24*j,60]],blue,4);
     for(let x of [186,244,296])houses(p,x,137);
-    p.txt('Radio station',10,159);p.txt('Homes',214,159);
+    p.txt('FM station',10,159);p.txt('Homes',214,159);
   });
   function plates({box,poly,arrow,path,txt},apart){
     box(0,83,320,82,'#DFAB79');
